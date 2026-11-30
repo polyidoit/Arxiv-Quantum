@@ -2,11 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-26**|**Conformal Quantum Geometry Induced by Entanglement**|Minggui Liang et.al.|[2611.36238](http://arxiv.org/abs/2611.36238)|null|
+|**2026-11-26**|**Violation of Bell Inequality with Time-Energy Entangled Photons over a 10.2 km Free-Space Link**|Lukas Bulla et.al.|[2611.36053](http://arxiv.org/abs/2611.36053)|null|
+|**2026-11-26**|**Nonlocality of Tree-Structured Quantum Networks under Relativistic Motion**|Tianci Feng et.al.|[2611.35377](http://arxiv.org/abs/2611.35377)|null|
 |**2026-11-25**|**Exact monogamy of steering and remote Wigner negativity for multimode Gaussian nodes**|Sudip Chakrabarty et.al.|[2611.34874](http://arxiv.org/abs/2611.34874)|null|
 |**2026-11-25**|**When Malus' Law Meets the Wigner-Bell Inequality: Violation by Nonseparable Classical Light**|Xiao-Feng Qian et.al.|[2611.33729](http://arxiv.org/abs/2611.33729)|null|
 |**2026-11-24**|**Classical phase space distributions for quantum states in cosmology: General states, operator ordering and the geometry of fading non-commutativity**|Alejandro Corichi et.al.|[2611.31912](http://arxiv.org/abs/2611.31912)|null|
@@ -1218,10 +1221,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-26**|**Unsuitable Mathematics: From Card Games to Probability**|Tiernan Colby et.al.|[2611.36725](http://arxiv.org/abs/2611.36725)|null|
+|**2026-11-26**|**Transition in Contextuality for random quantum circuits**|Enrico Bozzetto et.al.|[2611.35813](http://arxiv.org/abs/2611.35813)|null|
 |**2026-11-25**|**Experimental Quantum Hardware Benchmarks of Flat Non-Clifford Hypergraph States, Antipodal Obstructions, and Nonlocal Games on IBM Heron r2**|Filipe Martins Vono et.al.|[2611.34683](http://arxiv.org/abs/2611.34683)|null|
 |**2026-11-19**|**Communication-Aware UAV Spatio-Temporal Relay Cooperation and Planning in Complex Urban Environments**|Haoyu Zhang et.al.|[2611.25558](http://arxiv.org/abs/2611.25558)|null|
 |**2026-11-17**|**Isospin effects and symmetry energy in nuclear reactions**|Jerzy Łukasik et.al.|[2611.23355](http://arxiv.org/abs/2611.23355)|null|
-|**2026-11-15**|**Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction**|Yen-hsuan Tseng et.al.|[2611.19924](http://arxiv.org/abs/2611.19924)|null|
+|**2026-11-25**|**Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction**|Yen-hsuan Tseng et.al.|[2611.19924](http://arxiv.org/abs/2611.19924)|null|
 |**2026-11-12**|**Exact characterization of three-terminal fermion counting under one-body scattering**|Zhanning Wang et.al.|[2611.17122](http://arxiv.org/abs/2611.17122)|null|
 |**2026-11-12**|**GraphInfer: Statistical Inference for Decomposable Graphical Models in R**|Rodrigo Labouriau et.al.|[2611.17074](http://arxiv.org/abs/2611.17074)|null|
 |**2026-11-10**|**Sim(3)-TurboReg: Robust and Efficient Scale-Aware Registration via Tri-Scale Consistency**|Zijun Zhou et.al.|[2611.14135](http://arxiv.org/abs/2611.14135)|null|
@@ -1825,6 +1830,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**Operational characterization of dynamic imaginarity**|Chuanfa Wu et.al.|[2611.36807](http://arxiv.org/abs/2611.36807)|null|
+|**2026-11-26**|**CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum**|Milad Rafiee et.al.|[2611.36441](http://arxiv.org/abs/2611.36441)|null|
+|**2026-11-26**|**The second order $R$ transform for products of free operators**|Octavio Arizmendi et.al.|[2611.36275](http://arxiv.org/abs/2611.36275)|null|
+|**2026-11-26**|**Edge modes and Hadamard states for quantum electromagnetism**|Christopher J. Fewster et.al.|[2611.36243](http://arxiv.org/abs/2611.36243)|null|
 |**2026-11-25**|**State convertibility in quantum-state texture from a general form of free operations**|Jose Alfredo de Leon et.al.|[2611.34865](http://arxiv.org/abs/2611.34865)|null|
 |**2026-11-25**|**Monotonic probes of asymmetry and robustness of the quantum Mpemba effect**|Riccardo Travaglino et.al.|[2611.34853](http://arxiv.org/abs/2611.34853)|null|
 |**2026-11-25**|**Linearization of completely Lipschitz functions**|Javier Alejandro Chávez-Domínguez et.al.|[2611.34806](http://arxiv.org/abs/2611.34806)|null|
@@ -2558,6 +2567,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-26**|**Steering toward $\mathbb{Z}_2$ -symmetric states in monitored Clifford circuits with two-qubit feedback**|Yunsu Kim et.al.|[2611.35879](http://arxiv.org/abs/2611.35879)|null|
+|**2026-11-26**|**Transition in Contextuality for random quantum circuits**|Enrico Bozzetto et.al.|[2611.35813](http://arxiv.org/abs/2611.35813)|null|
 |**2026-11-25**|**Late-time OTOCs in Toda conformal field theory**|Giwan Kim et.al.|[2611.33744](http://arxiv.org/abs/2611.33744)|null|
 |**2026-11-24**|**Classical algorithms for sparse random Hamiltonians via free probability**|Matthew Ding et.al.|[2611.33128](http://arxiv.org/abs/2611.33128)|null|
 |**2026-11-24**|**Cosmological Constant Screening from Quantum Horizon Chaos**|Chong-Sun Chu et.al.|[2611.32839](http://arxiv.org/abs/2611.32839)|null|
@@ -3560,6 +3571,12 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-11-26**|**qSink: Hiding QEC Decoder Latency through Conditional-Correction Sinking**|Alessio Cicero et.al.|[2611.36028](http://arxiv.org/abs/2611.36028)|null|
+|**2026-11-26**|**MaLiang: Painting Playable Game Worlds from Numbers**|Zhiyang Deng et.al.|[2611.35782](http://arxiv.org/abs/2611.35782)|null|
+|**2026-11-26**|**A spectral improvement of the Ashikhmin--Litsyn bound for quantum codes**|Yu-Xuan Zhang et.al.|[2611.35732](http://arxiv.org/abs/2611.35732)|null|
+|**2026-11-26**|**Asymptotically good construction of EAQECC with controlled amount of entanglement**|Ryutaroh Matsumoto et.al.|[2611.35348](http://arxiv.org/abs/2611.35348)|null|
+|**2026-11-25**|**Complementary-gap post-selection in the surface code under depolarizing noise**|Tushar Pandey et.al.|[2611.35323](http://arxiv.org/abs/2611.35323)|null|
+|**2026-11-25**|**Demonstration of Logical Gates on a Fault-Tolerantly Encoded Logical Qutrit**|Peter Tirler et.al.|[2611.35242](http://arxiv.org/abs/2611.35242)|null|
 |**2026-11-25**|**Neural Network Decoders For Qubit Loss**|J. Wilson Staples et.al.|[2611.34891](http://arxiv.org/abs/2611.34891)|null|
 |**2026-11-25**|**Full Structure Recovery of Linearized Reed-Solomon Codes**|Valentina Astore et.al.|[2611.34835](http://arxiv.org/abs/2611.34835)|null|
 |**2026-11-25**|**LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search**|Maria Ilektra Plakitsi et.al.|[2611.34634](http://arxiv.org/abs/2611.34634)|null|

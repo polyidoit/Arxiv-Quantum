@@ -1,4 +1,4 @@
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -16,6 +16,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Robust and parallel semi-device-independent self-testing of distinct quantum systems**|Dhananjoy Ghosh et.al.|[2611.40868](http://arxiv.org/abs/2611.40868)|null|
+|**2026-11-30**|**Deterministic Multiphoton Entanglement Towards Fault Tolerance**|Bálint Sárközi et.al.|[2611.40634](http://arxiv.org/abs/2611.40634)|null|
 |**2026-11-27**|**How many settings can a tight Bell inequality require?**|Emmanuel Zambrini Cruzeiro et.al.|[2611.37893](http://arxiv.org/abs/2611.37893)|null|
 |**2026-11-27**|**Entangled photons from classical field theory**|C. Wetterich et.al.|[2611.37829](http://arxiv.org/abs/2611.37829)|null|
 |**2026-11-26**|**Conformal Quantum Geometry Induced by Entanglement**|Minggui Liang et.al.|[2611.36238](http://arxiv.org/abs/2611.36238)|null|
@@ -859,12 +861,16 @@
 |**2016-04-06**|**Genuinely multipartite entangled quantum states with fully local hidden variable models and hidden multipartite nonlocality**|Joseph Bowles et.al.|[1511.08401](http://arxiv.org/abs/1511.08401)|null|
 |**2015-01-13**|**Bell Inequality and Many-Worlds Interpretation**|Lev Vaidman et.al.|[1501.02691](http://arxiv.org/abs/1501.02691)|null|
 
-<p align=right>(<a href=#Updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261203>back to top</a>)</p>
 
 ## Quantum causal model
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-01**|**Approaching the Luders bound of the Leggett-Garg inequality with near-maximal atmospheric leptonic mixing**|Son Cao et.al.|[2612.02883](http://arxiv.org/abs/2612.02883)|null|
+|**2026-11-29**|**On spacetime quantum states**|James Fullwood et.al.|[2611.40134](http://arxiv.org/abs/2611.40134)|null|
+|**2026-11-29**|**Modular tomography of perturbative quantum causal shadows II: Local positivity**|Liangyu Chen et.al.|[2611.39791](http://arxiv.org/abs/2611.39791)|null|
+|**2026-11-29**|**Modular tomography of perturbative quantum causal shadows I: Averaged positivity**|Liangyu Chen et.al.|[2611.39785](http://arxiv.org/abs/2611.39785)|null|
 |**2026-11-17**|**Quantum Causal Compatibility from Spatiotemporal Correlations**|Ya-Xi Ban et.al.|[2611.22156](http://arxiv.org/abs/2611.22156)|null|
 |**2026-11-14**|**Quantum Dynamics of Dynamics**|Takano Taira et.al.|[2611.19265](http://arxiv.org/abs/2611.19265)|null|
 |**2026-11-12**|**Probing Spatiotemporal Quantum Correlations with Two-Qubit Relaxometry**|Christina Psaroudaki et.al.|[2611.17509](http://arxiv.org/abs/2611.17509)|null|
@@ -1230,12 +1236,13 @@
 |**2020-03-04**|**Thermodynamics of Quantum Causal Models: An Inclusive, Hamiltonian Approach**|Philipp Strasberg et.al.|[1911.01730](http://arxiv.org/abs/1911.01730)|null|
 |**2019-11-25**|**Quantum Causal Influence**|Jordan Cotler et.al.|[1811.05485](http://arxiv.org/abs/1811.05485)|null|
 
-<p align=right>(<a href=#Updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261203>back to top</a>)</p>
 
 ## Quantum contextuality
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-01**|**Free-streaming distance bounds and Lyman- $α$ forest mass limits for nonthermal dark matter**|Zixuan Xu et.al.|[2611.39525](http://arxiv.org/abs/2611.39525)|null|
 |**2026-11-26**|**Unsuitable Mathematics: From Card Games to Probability**|Tiernan Colby et.al.|[2611.36725](http://arxiv.org/abs/2611.36725)|null|
 |**2026-11-26**|**Transition in Contextuality for random quantum circuits**|Enrico Bozzetto et.al.|[2611.35813](http://arxiv.org/abs/2611.35813)|null|
 |**2026-11-25**|**Experimental Quantum Hardware Benchmarks of Flat Non-Clifford Hypergraph States, Antipodal Obstructions, and Nonlocal Games on IBM Heron r2**|Filipe Martins Vono et.al.|[2611.34683](http://arxiv.org/abs/2611.34683)|null|
@@ -1600,12 +1607,13 @@
 |**2016-02-17**|**Some Examples of Contextuality in Physics: Implications to Quantum Cognition**|J. Acacio de Barros et.al.|[1512.00033](http://arxiv.org/abs/1512.00033)|null|
 |**2014-09-30**|**An order-theoretic quantification of contextuality**|Ian T. Durham et.al.|[1409.6643](http://arxiv.org/abs/1409.6643)|null|
 
-<p align=right>(<a href=#Updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261203>back to top</a>)</p>
 
 ## Quantum steering
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-25**|**Robustness of network quantum steering under Hawking effect**|Wen-Mei Li et.al.|[2611.38048](http://arxiv.org/abs/2611.38048)|null|
 |**2026-11-17**|**Steerability in top quark decays at the LHC**|Tao Han et.al.|[2611.23368](http://arxiv.org/abs/2611.23368)|null|
 |**2026-11-13**|**Quantum Advantage in Assisted Work Distillation from Complementary Correlations**|Chellasamy Jebarathinam et.al.|[2611.14173](http://arxiv.org/abs/2611.14173)|null|
 |**2026-11-06**|**Critical properties of EPR steering**|Yu-Xuan Zhang et.al.|[2611.09321](http://arxiv.org/abs/2611.09321)|null|
@@ -1843,12 +1851,20 @@
 |**2014-02-18**|**Genuine multipartite Einstein-Podolsky-Rosen steering**|Q. Y. He et.al.|[1212.2270](http://arxiv.org/abs/1212.2270)|null|
 |**2011-01-26**|**Experimental EPR-Steering of Bell-local States**|D. J. Saunders et.al.|[0909.0805](http://arxiv.org/abs/0909.0805)|null|
 
-<p align=right>(<a href=#Updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261203>back to top</a>)</p>
 
 ## Resource theory
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**Unwrite: Deleting Records from Linear Attention Memory without Replay**|Yihao Qiao et.al.|[2612.04321](http://arxiv.org/abs/2612.04321)|null|
+|**2026-12-02**|**Amplifying Work Capacity in Bending and Twisting Soft Fabric Actuators via McKibben-Type Braiding**|Jonathan Realmuto et.al.|[2612.03211](http://arxiv.org/abs/2612.03211)|null|
+|**2026-12-01**|**Nested resource theories of entanglement and fermionic non-gaussianity**|N. Gigena et.al.|[2612.02613](http://arxiv.org/abs/2612.02613)|null|
+|**2026-11-30**|**MEROS: The More a ViT Sees, the Less Precise It Needs to Attend**|Hao Yu et.al.|[2611.40234](http://arxiv.org/abs/2611.40234)|null|
+|**2026-11-29**|**AKLT Entanglement via Quantum Filtering**|Amenallah Andolsi et.al.|[2611.40020](http://arxiv.org/abs/2611.40020)|null|
+|**2026-11-28**|**Free State Words, Claws and Lists: A Collision Attack on 39-Step SHA-256 in One MiB**|Dariia Porechna et.al.|[2611.38903](http://arxiv.org/abs/2611.38903)|null|
+|**2026-11-28**|**Operator preconditioning for fictitious domain discretizations of elliptic interface problems**|Marco Feder et.al.|[2611.38685](http://arxiv.org/abs/2611.38685)|null|
+|**2026-11-28**|**Magic resource theory and central limit theorem for quantum channels via Ruzsa divergence**|Linmao Wang et.al.|[2611.38646](http://arxiv.org/abs/2611.38646)|null|
 |**2026-11-27**|**Stationary superfluid wakes above the critical velocity**|Niccolò Geracitano et.al.|[2611.37747](http://arxiv.org/abs/2611.37747)|null|
 |**2026-11-27**|**Operational characterization of dynamic imaginarity**|Chuanfa Wu et.al.|[2611.36807](http://arxiv.org/abs/2611.36807)|null|
 |**2026-11-26**|**CEFIRA: Modular Correlation-Aware Ensemble for VNF Performance Forecasting in Computing Continuum**|Milad Rafiee et.al.|[2611.36441](http://arxiv.org/abs/2611.36441)|null|
@@ -2583,12 +2599,19 @@
 |**2019-05-01**|**Resource theory of quantum thermodynamics: Thermal operations and Second Laws**|Nelly Ng et.al.|[1805.09564](http://arxiv.org/abs/1805.09564)|null|
 |**2016-12-28**|**Relative submajorization and its use in quantum resource theories**|Joseph M. Renes et.al.|[1510.03695](http://arxiv.org/abs/1510.03695)|null|
 
-<p align=right>(<a href=#Updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261203>back to top</a>)</p>
 
 ## Quantum chaos and information scrambling
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-01**|**Anomalous Classical Limit of the Quantum Lyapunov Exponent**|Yu-Hang Jin et.al.|[2612.01498](http://arxiv.org/abs/2612.01498)|null|
+|**2026-12-01**|**Non-Markovian Many-Body Quantum Chaos**|Jie-ping Zheng et.al.|[2612.00645](http://arxiv.org/abs/2612.00645)|null|
+|**2026-11-30**|**Large Nonclassical Probability Transport on a Ring**|Shiloh Kiu et.al.|[2612.00327](http://arxiv.org/abs/2612.00327)|null|
+|**2026-11-30**|**Full Eigenstate Thermalization in all-to-all Majorana Models**|Abhik Kumar Saha et.al.|[2611.40470](http://arxiv.org/abs/2611.40470)|null|
+|**2026-11-29**|**Bottlenecked scrambling of boundary information in nonintegrable Ising chains**|Rohit Kumar Shukla et.al.|[2611.40023](http://arxiv.org/abs/2611.40023)|null|
+|**2026-11-28**|**Quantum Information Scrambling in Liouvillian Skin Effects**|Mahn-Soo Choi et.al.|[2611.38574](http://arxiv.org/abs/2611.38574)|null|
+|**2026-11-28**|**Out-of-time-order correlators with conformal boundary conditions**|Hare Krishna et.al.|[2611.38457](http://arxiv.org/abs/2611.38457)|null|
 |**2026-11-27**|**A Quantum Duality for Grokking Transformers**|Yu-An Chen et.al.|[2611.37934](http://arxiv.org/abs/2611.37934)|null|
 |**2026-11-26**|**Steering toward $\mathbb{Z}_2$ -symmetric states in monitored Clifford circuits with two-qubit feedback**|Yunsu Kim et.al.|[2611.35879](http://arxiv.org/abs/2611.35879)|null|
 |**2026-11-26**|**Transition in Contextuality for random quantum circuits**|Enrico Bozzetto et.al.|[2611.35813](http://arxiv.org/abs/2611.35813)|null|
@@ -3588,7 +3611,7 @@
 |**2024-01-25**|**Scrambling Dynamics and Out-of-Time Ordered Correlators in Quantum Many-Body Systems: a Tutorial**|Shenglong Xu et.al.|[2202.07060](http://arxiv.org/abs/2202.07060)|null|
 |**2022-10-04**|**Entanglement dynamics in hybrid quantum circuits**|Andrew C. Potter et.al.|[2111.08018](http://arxiv.org/abs/2111.08018)|null|
 
-<p align=right>(<a href=#Updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261203>back to top</a>)</p>
 
 ## Quantum error-correction code
 
@@ -3596,6 +3619,16 @@
 |---|---|---|---|---|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-02**|**Error Detection versus Zero-Noise Extrapolation for Logical CCZ Magic in the [[8,3,2]] Code on Heavy-Hex and Trapped-Ion Processors**|Filipe Martins Vono et.al.|[2612.04259](http://arxiv.org/abs/2612.04259)|null|
+|**2026-12-01**|**Relative entropy of mixtures of excited states in conformal field theory**|Nima Lashkari et.al.|[2612.02581](http://arxiv.org/abs/2612.02581)|null|
+|**2026-12-01**|**Saturating intrinsic geometry constraints of quantum codes**|Yimin Lu et.al.|[2612.02388](http://arxiv.org/abs/2612.02388)|null|
+|**2026-12-01**|**Quantum distance of large symmetry-sector codes equals a classical systole**|Jan Jakob et.al.|[2612.02314](http://arxiv.org/abs/2612.02314)|null|
+|**2026-12-01**|**Real-time decoding of quantum kirigami for fast computation with a high-rate code**|Natalie C. Brown et.al.|[2612.02257](http://arxiv.org/abs/2612.02257)|null|
+|**2026-12-01**|**Scaling Laws for Neural Quantum Error Decoding**|Zhai Wang et.al.|[2612.02250](http://arxiv.org/abs/2612.02250)|null|
+|**2026-12-01**|**Finiteness of Shallow Logical Operators and a Sharp Depth Threshold**|Yimin Lu et.al.|[2612.02000](http://arxiv.org/abs/2612.02000)|null|
+|**2026-12-01**|**Fast and Accurate Correlated Decoding of Quantum Error-Correcting Codes**|Yiming Zhang et.al.|[2612.01694](http://arxiv.org/abs/2612.01694)|null|
+|**2026-12-02**|**Consensus matching decoder for quantum low-density parity-check codes under circuit-level noise**|Seok-Hyung Lee et.al.|[2612.01535](http://arxiv.org/abs/2612.01535)|null|
+|**2026-12-01**|**Optimal lengths of permutation-invariant quantum codes**|Yu-Xuan Zhang et.al.|[2612.00683](http://arxiv.org/abs/2612.00683)|null|
 |**2026-11-27**|**Weight- $6$ Generalized Bicycle Codes with Growing Dimension and Minimum Distance**|Thamadathil Aswanth et.al.|[2611.37930](http://arxiv.org/abs/2611.37930)|null|
 |**2026-11-27**|**Asymmetric quantum codes in the subfield metric**|Carlos Galindo et.al.|[2611.37843](http://arxiv.org/abs/2611.37843)|null|
 |**2026-11-27**|**Analog preparation of absolutely maximally entangled states**|Marcin Płodzień et.al.|[2611.37787](http://arxiv.org/abs/2611.37787)|null|
@@ -6417,5 +6450,5 @@
 |**2020-04-02**|**Parallelized quantum error correction with fracton topological codes**|Benjamin J. Brown et.al.|[1901.08061](http://arxiv.org/abs/1901.08061)|null|
 |**2023-08-21**|**Graphical Structures for Design and Verification of Quantum Error Correction**|Nicholas Chancellor et.al.|[1611.08012](http://arxiv.org/abs/1611.08012)|null|
 
-<p align=right>(<a href=#Updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261203>back to top</a>)</p>
 

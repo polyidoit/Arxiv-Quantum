@@ -2,11 +2,12 @@
 layout: default
 ---
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Device-Independent Conference Key Agreement via Tripartite Routed Bell Tests**|Xin Kuang et.al.|[2612.07326](http://arxiv.org/abs/2612.07326)|null|
 |**2026-12-03**|**Bell inequalities in quantum networks for commuting von Neumann algebras: models, maximal violation, and applications into QFT**|Shuyuan Yang et.al.|[2612.05592](http://arxiv.org/abs/2612.05592)|null|
 |**2026-12-02**|**Determinism, superdeterminism, and measurement independence in Bell-type setups**|Francesco Giacosa et.al.|[2612.04518](http://arxiv.org/abs/2612.04518)|null|
 |**2026-11-30**|**Robust and parallel semi-device-independent self-testing of distinct quantum systems**|Dhananjoy Ghosh et.al.|[2611.40868](http://arxiv.org/abs/2611.40868)|null|
@@ -1232,6 +1233,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**The action cost of information: A structural framework for quantum contextuality**|Maksym Altunin et.al.|[2612.07116](http://arxiv.org/abs/2612.07116)|null|
 |**2026-12-03**|**Intersections of standard invariants of commuting square subfactors**|Remus Nicoara et.al.|[2612.06034](http://arxiv.org/abs/2612.06034)|null|
 |**2026-12-03**|**Physics-Grounded Graph Agents for Coordinated DRC Closure**|Zihao Zeng et.al.|[2612.05220](http://arxiv.org/abs/2612.05220)|null|
 |**2026-12-01**|**Free-streaming distance bounds and Lyman- $α$ forest mass limits for nonthermal dark matter**|Zixuan Xu et.al.|[2611.39525](http://arxiv.org/abs/2611.39525)|null|
@@ -1845,6 +1847,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Asymptotic Stability of Stationary Solutions of a Drift-Diffusion System for Electrical Discharge in MEMS Micro-Gaps**|Runan He et.al.|[2612.07893](http://arxiv.org/abs/2612.07893)|null|
+|**2026-12-04**|**Controlling the interplay between high- and low-energy oscillations in a Hubbard dimer**|Lukas Litzba et.al.|[2612.07541](http://arxiv.org/abs/2612.07541)|null|
+|**2026-12-04**|**Strict quantizations from deformations of operator algebras**|Raphaël Clouâtre et.al.|[2612.06680](http://arxiv.org/abs/2612.06680)|null|
 |**2026-12-03**|**Exploration through Splicing**|Itay Hazan et.al.|[2612.06076](http://arxiv.org/abs/2612.06076)|null|
 |**2026-12-02**|**Unwrite: Deleting Records from Linear Attention Memory without Replay**|Yihao Qiao et.al.|[2612.04321](http://arxiv.org/abs/2612.04321)|null|
 |**2026-12-02**|**Amplifying Work Capacity in Bending and Twisting Soft Fabric Actuators via McKibben-Type Braiding**|Jonathan Realmuto et.al.|[2612.03211](http://arxiv.org/abs/2612.03211)|null|
@@ -3604,6 +3609,14 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-04**|**How to take the continuum limit of a gravity algebra**|Chris Akers et.al.|[2612.07888](http://arxiv.org/abs/2612.07888)|null|
+|**2026-12-04**|**Spectral Recovery Learning for Measurement-Free Quantum Error Correction**|Chia-Tso Lai et.al.|[2612.07634](http://arxiv.org/abs/2612.07634)|null|
+|**2026-12-04**|**Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays**|Diane Zink et.al.|[2612.07454](http://arxiv.org/abs/2612.07454)|null|
+|**2026-12-04**|**Tracing AI-Assisted Codes to Multimodal Interview Evidence: A Usability Study of ChromaScribe**|Ester Chen et.al.|[2612.07051](http://arxiv.org/abs/2612.07051)|null|
+|**2026-12-04**|**SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders**|Adrian Liu et.al.|[2612.07034](http://arxiv.org/abs/2612.07034)|null|
+|**2026-12-04**|**Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale**|Hong-Ye Hu et.al.|[2612.06857](http://arxiv.org/abs/2612.06857)|null|
+|**2026-12-03**|**Stochastic Decoding of Quantum LDPC Codes**|Zhengyu Cai et.al.|[2612.06457](http://arxiv.org/abs/2612.06457)|null|
+|**2026-12-03**|**Cluster Decoders Part I: Near-Optimality on the Surface Code**|Nicholas Agia et.al.|[2612.06400](http://arxiv.org/abs/2612.06400)|null|
 |**2026-12-03**|**Constructive examples of superadditivity of classical communication via quantum error correcting codes**|Peixue Wu et.al.|[2612.06131](http://arxiv.org/abs/2612.06131)|null|
 |**2026-12-03**|**Efficient and Addressable Magic State Cultivation on High-Rate Codes**|Cheng-Cheng Yu et.al.|[2612.05984](http://arxiv.org/abs/2612.05984)|null|
 |**2026-12-03**|**From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications**|Chao Xu et.al.|[2612.05901](http://arxiv.org/abs/2612.05901)|null|

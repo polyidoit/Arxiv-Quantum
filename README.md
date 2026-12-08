@@ -16,6 +16,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-05**|**Sequential sharing of Bell nonlocality in continuous-variable systems**|Sudip Chakrabarty et.al.|[2612.08605](http://arxiv.org/abs/2612.08605)|null|
 |**2026-12-04**|**Device-Independent Conference Key Agreement via Tripartite Routed Bell Tests**|Xin Kuang et.al.|[2612.07326](http://arxiv.org/abs/2612.07326)|null|
 |**2026-12-03**|**Bell inequalities in quantum networks for commuting von Neumann algebras: models, maximal violation, and applications into QFT**|Shuyuan Yang et.al.|[2612.05592](http://arxiv.org/abs/2612.05592)|null|
 |**2026-12-02**|**Determinism, superdeterminism, and measurement independence in Bell-type setups**|Francesco Giacosa et.al.|[2612.04518](http://arxiv.org/abs/2612.04518)|null|
@@ -1246,12 +1247,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-05**|**Compatibility Bounds for Strong Edge-Colouring of Bipartite Graphs**|Xiaolei Lu et.al.|[2612.09046](http://arxiv.org/abs/2612.09046)|null|
 |**2026-12-02**|**The action cost of information: A structural framework for quantum contextuality**|Maksym Altunin et.al.|[2612.07116](http://arxiv.org/abs/2612.07116)|null|
-|**2026-12-03**|**Intersections of standard invariants of commuting square subfactors**|Remus Nicoara et.al.|[2612.06034](http://arxiv.org/abs/2612.06034)|null|
+|**2026-12-06**|**Intersections of standard invariants of commuting square subfactors**|Remus Nicoara et.al.|[2612.06034](http://arxiv.org/abs/2612.06034)|null|
 |**2026-12-03**|**Physics-Grounded Graph Agents for Coordinated DRC Closure**|Zihao Zeng et.al.|[2612.05220](http://arxiv.org/abs/2612.05220)|null|
 |**2026-12-01**|**Free-streaming distance bounds and Lyman- $α$ forest mass limits for nonthermal dark matter**|Zixuan Xu et.al.|[2611.39525](http://arxiv.org/abs/2611.39525)|null|
 |**2026-11-26**|**Unsuitable Mathematics: From Card Games to Probability**|Tiernan Colby et.al.|[2611.36725](http://arxiv.org/abs/2611.36725)|null|
-|**2026-11-26**|**Transition in Contextuality for random quantum circuits**|Enrico Bozzetto et.al.|[2611.35813](http://arxiv.org/abs/2611.35813)|null|
+|**2026-12-07**|**Transition in Contextuality for random quantum circuits**|Enrico Bozzetto et.al.|[2611.35813](http://arxiv.org/abs/2611.35813)|null|
 |**2026-11-25**|**Experimental Quantum Hardware Benchmarks of Flat Non-Clifford Hypergraph States, Antipodal Obstructions, and Nonlocal Games on IBM Heron r2**|Filipe Martins Vono et.al.|[2611.34683](http://arxiv.org/abs/2611.34683)|null|
 |**2026-11-19**|**Communication-Aware UAV Spatio-Temporal Relay Cooperation and Planning in Complex Urban Environments**|Haoyu Zhang et.al.|[2611.25558](http://arxiv.org/abs/2611.25558)|null|
 |**2026-11-17**|**Isospin effects and symmetry energy in nuclear reactions**|Jerzy Łukasik et.al.|[2611.23355](http://arxiv.org/abs/2611.23355)|null|
@@ -1620,6 +1622,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-05**|**Can an energy gap difference optimize directional quantum steering harvesting near a BTZ black hole?**|Xiaobao Liu et.al.|[2612.08484](http://arxiv.org/abs/2612.08484)|null|
 |**2026-11-25**|**Robustness of network quantum steering under Hawking effect**|Wen-Mei Li et.al.|[2611.38048](http://arxiv.org/abs/2611.38048)|null|
 |**2026-11-17**|**Steerability in top quark decays at the LHC**|Tao Han et.al.|[2611.23368](http://arxiv.org/abs/2611.23368)|null|
 |**2026-11-13**|**Quantum Advantage in Assisted Work Distillation from Complementary Correlations**|Chellasamy Jebarathinam et.al.|[2611.14173](http://arxiv.org/abs/2611.14173)|null|
@@ -1864,6 +1867,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access**|Xi Wang et.al.|[2612.11697](http://arxiv.org/abs/2612.11697)|null|
+|**2026-12-07**|**A model study of type-XY spin-orbit torque switching under out-of-plane magnetic anisotropy**|Qingyuan Shu et.al.|[2612.10522](http://arxiv.org/abs/2612.10522)|null|
+|**2026-12-07**|**Quantum State Texture Distillation**|Yiding Wang et.al.|[2612.10216](http://arxiv.org/abs/2612.10216)|null|
+|**2026-12-05**|**SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models**|Jiaqian Zhu et.al.|[2612.09158](http://arxiv.org/abs/2612.09158)|null|
+|**2026-12-05**|**Some recent results on biological control models with pest-predator dependent functional response and additional food**|Aniket Banerjee et.al.|[2612.08546](http://arxiv.org/abs/2612.08546)|null|
 |**2026-12-04**|**Asymptotic Stability of Stationary Solutions of a Drift-Diffusion System for Electrical Discharge in MEMS Micro-Gaps**|Runan He et.al.|[2612.07893](http://arxiv.org/abs/2612.07893)|null|
 |**2026-12-04**|**Controlling the interplay between high- and low-energy oscillations in a Hubbard dimer**|Lukas Litzba et.al.|[2612.07541](http://arxiv.org/abs/2612.07541)|null|
 |**2026-12-04**|**Strict quantizations from deformations of operator algebras**|Raphaël Clouâtre et.al.|[2612.06680](http://arxiv.org/abs/2612.06680)|null|
@@ -2616,6 +2624,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**Learning from the classical part of quantum echoes**|Namit Anand et.al.|[2612.11329](http://arxiv.org/abs/2612.11329)|null|
+|**2026-12-07**|**Heuristic Quantum Advantage from the Butterfly Effect: OTOCs of Charge-Conserving Circuits on a Trapped-Ion Processor**|Hrant Gharibyan et.al.|[2612.10163](http://arxiv.org/abs/2612.10163)|null|
+|**2026-12-06**|**Strong Mpemba effect in quantum scrambling**|Lei Pan et.al.|[2612.09779](http://arxiv.org/abs/2612.09779)|null|
 |**2026-12-01**|**Anomalous Classical Limit of the Quantum Lyapunov Exponent**|Yu-Hang Jin et.al.|[2612.01498](http://arxiv.org/abs/2612.01498)|null|
 |**2026-12-01**|**Non-Markovian Many-Body Quantum Chaos**|Jie-ping Zheng et.al.|[2612.00645](http://arxiv.org/abs/2612.00645)|null|
 |**2026-11-30**|**Large Nonclassical Probability Transport on a Ring**|Shiloh Kiu et.al.|[2612.00327](http://arxiv.org/abs/2612.00327)|null|
@@ -3630,6 +3641,16 @@
 |---|---|---|---|---|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-07**|**Low-overhead quantum memories with higher-weight stabilizers**|Zijian Liang et.al.|[2612.11714](http://arxiv.org/abs/2612.11714)|null|
+|**2026-12-07**|**Online Neural Postselection of Fault-Tolerant Quantum Resources**|Hongkun Chen et.al.|[2612.11713](http://arxiv.org/abs/2612.11713)|null|
+|**2026-12-07**|**Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders**|Kazi Mahathir Rahman et.al.|[2612.11630](http://arxiv.org/abs/2612.11630)|null|
+|**2026-12-07**|**Improving Weighted Union-Find Decoding Toward MWPM for Near-Term Surface-Code Quantum Computing**|Heramb Kumar Karil et.al.|[2612.11609](http://arxiv.org/abs/2612.11609)|null|
+|**2026-12-07**|**Fault-Tolerant Compilation of Guppy Programs**|Pablo Andres-Martinez et.al.|[2612.11582](http://arxiv.org/abs/2612.11582)|null|
+|**2026-12-07**|**Ultra-high-rate qLDPC codes with static qubits**|Laura Pecorari et.al.|[2612.11514](http://arxiv.org/abs/2612.11514)|null|
+|**2026-12-07**|**Entropy Inequalities and Saturations**|Lin Zhang et.al.|[2612.11014](http://arxiv.org/abs/2612.11014)|null|
+|**2026-12-07**|**Confinement-stabilized heralded quantum memory**|Shreyas Sadugol et.al.|[2612.10881](http://arxiv.org/abs/2612.10881)|null|
+|**2026-12-07**|**Learning Editorial Decisions as Executable Caption Programs for Unscripted Entertainment**|Oh Hyun-Bin et.al.|[2612.10873](http://arxiv.org/abs/2612.10873)|null|
+|**2026-12-07**|**A High-Rate qLDPC Code Encoding 970 Logical Qubits**|Yuliang Xiong et.al.|[2612.10464](http://arxiv.org/abs/2612.10464)|null|
 |**2026-12-04**|**How to take the continuum limit of a gravity algebra**|Chris Akers et.al.|[2612.07888](http://arxiv.org/abs/2612.07888)|null|
 |**2026-12-04**|**Spectral Recovery Learning for Measurement-Free Quantum Error Correction**|Chia-Tso Lai et.al.|[2612.07634](http://arxiv.org/abs/2612.07634)|null|
 |**2026-12-04**|**Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays**|Diane Zink et.al.|[2612.07454](http://arxiv.org/abs/2612.07454)|null|

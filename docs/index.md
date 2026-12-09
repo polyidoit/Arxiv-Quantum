@@ -2,11 +2,12 @@
 layout: default
 ---
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Genuinely nonlocal no-signaling measurements: quantum theory and beyond**|Hari Krishnan SV et.al.|[2612.13158](http://arxiv.org/abs/2612.13158)|null|
 |**2026-12-05**|**Sequential sharing of Bell nonlocality in continuous-variable systems**|Sudip Chakrabarty et.al.|[2612.08605](http://arxiv.org/abs/2612.08605)|null|
 |**2026-12-04**|**Device-Independent Conference Key Agreement via Tripartite Routed Bell Tests**|Xin Kuang et.al.|[2612.07326](http://arxiv.org/abs/2612.07326)|null|
 |**2026-12-03**|**Bell inequalities in quantum networks for commuting von Neumann algebras: models, maximal violation, and applications into QFT**|Shuyuan Yang et.al.|[2612.05592](http://arxiv.org/abs/2612.05592)|null|
@@ -1850,6 +1851,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes**|Sergio Bengoechea et.al.|[2612.13489](http://arxiv.org/abs/2612.13489)|null|
+|**2026-12-08**|**Exemplar-Free Few-Shot Class-Incremental Learning with Frozen Statistics**|Vishal Thengane et.al.|[2612.13285](http://arxiv.org/abs/2612.13285)|null|
+|**2026-12-08**|**Bioaugmented remediation as an environmentally transmitted infection: Threshold dynamics and dosing control**|Arnav Krishnan et.al.|[2612.12998](http://arxiv.org/abs/2612.12998)|null|
+|**2026-12-08**|**Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention**|Sangheon Lee et.al.|[2612.12939](http://arxiv.org/abs/2612.12939)|null|
+|**2026-12-08**|**User Admission and Power Control for URLLC in Cell-Free Massive MIMO**|Jianchen Zhu et.al.|[2612.12445](http://arxiv.org/abs/2612.12445)|null|
+|**2026-12-07**|**Linear interpolation of many-body quantum states needs a long-range quantum channel**|Ryohei Kobayashi et.al.|[2612.11887](http://arxiv.org/abs/2612.11887)|null|
 |**2026-12-07**|**FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access**|Xi Wang et.al.|[2612.11697](http://arxiv.org/abs/2612.11697)|null|
 |**2026-12-07**|**A model study of type-XY spin-orbit torque switching under out-of-plane magnetic anisotropy**|Qingyuan Shu et.al.|[2612.10522](http://arxiv.org/abs/2612.10522)|null|
 |**2026-12-07**|**Quantum State Texture Distillation**|Yiding Wang et.al.|[2612.10216](http://arxiv.org/abs/2612.10216)|null|
@@ -2605,6 +2612,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**All Gates in the Two-Qutrit Dual-Unitary Hierarchy**|Mateo Cárdenes Wuttig et.al.|[2612.13676](http://arxiv.org/abs/2612.13676)|null|
+|**2026-12-08**|**Mesoscopic Dynamics under Broken Symmetries: From Quantum Chaos to Topological Whispering-Gallery Modes**|Tim Rudolph et.al.|[2612.13508](http://arxiv.org/abs/2612.13508)|null|
+|**2026-12-08**|**Microwave networks from random-matrix statistics to isoscattering non-isospectral graphs**|Afshin Akhshani et.al.|[2612.12875](http://arxiv.org/abs/2612.12875)|null|
+|**2026-12-08**|**Entangled by Geometry: From Random Quantum Circuits to Random Tensor Networks**|Taisei Matsuo et.al.|[2612.12874](http://arxiv.org/abs/2612.12874)|null|
 |**2026-12-07**|**Learning from the classical part of quantum echoes**|Namit Anand et.al.|[2612.11329](http://arxiv.org/abs/2612.11329)|null|
 |**2026-12-07**|**Heuristic Quantum Advantage from the Butterfly Effect: OTOCs of Charge-Conserving Circuits on a Trapped-Ion Processor**|Hrant Gharibyan et.al.|[2612.10163](http://arxiv.org/abs/2612.10163)|null|
 |**2026-12-06**|**Strong Mpemba effect in quantum scrambling**|Lei Pan et.al.|[2612.09779](http://arxiv.org/abs/2612.09779)|null|
@@ -3620,6 +3631,7 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-07**|**HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy**|Suhas Vittal et.al.|[2612.12161](http://arxiv.org/abs/2612.12161)|null|
 |**2026-12-07**|**Low-overhead quantum memories with higher-weight stabilizers**|Zijian Liang et.al.|[2612.11714](http://arxiv.org/abs/2612.11714)|null|
 |**2026-12-07**|**Online Neural Postselection of Fault-Tolerant Quantum Resources**|Hongkun Chen et.al.|[2612.11713](http://arxiv.org/abs/2612.11713)|null|
 |**2026-12-07**|**Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders**|Kazi Mahathir Rahman et.al.|[2612.11630](http://arxiv.org/abs/2612.11630)|null|

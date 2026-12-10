@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -861,6 +861,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Testing temporal order, memory, and entanglement with quantum states over spacetime**|Seok Hyung Lie et.al.|[2612.13442](http://arxiv.org/abs/2612.13442)|null|
 |**2026-12-02**|**Genuine advantages of coherent feedback-control in quantum metrology**|Leonardo S. V. Santos et.al.|[2612.04655](http://arxiv.org/abs/2612.04655)|null|
 |**2026-12-01**|**Approaching the Luders bound of the Leggett-Garg inequality with near-maximal atmospheric leptonic mixing**|Son Cao et.al.|[2612.02883](http://arxiv.org/abs/2612.02883)|null|
 |**2026-11-29**|**On spacetime quantum states**|James Fullwood et.al.|[2611.40134](http://arxiv.org/abs/2611.40134)|null|
@@ -3631,6 +3632,7 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-09**|**Distance-preserving surface code lattice surgery with $d$ intermodule Bell pairs**|Timo Hillmann et.al.|[2612.14126](http://arxiv.org/abs/2612.14126)|null|
 |**2026-12-07**|**HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy**|Suhas Vittal et.al.|[2612.12161](http://arxiv.org/abs/2612.12161)|null|
 |**2026-12-07**|**Low-overhead quantum memories with higher-weight stabilizers**|Zijian Liang et.al.|[2612.11714](http://arxiv.org/abs/2612.11714)|null|
 |**2026-12-07**|**Online Neural Postselection of Fault-Tolerant Quantum Resources**|Hongkun Chen et.al.|[2612.11713](http://arxiv.org/abs/2612.11713)|null|

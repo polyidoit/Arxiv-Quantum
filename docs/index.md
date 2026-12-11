@@ -2,11 +2,13 @@
 layout: default
 ---
 
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**An alternative approach to nonlocality: The one-sided Bell polytope**|Anna Steffinlongo et.al.|[2612.17107](http://arxiv.org/abs/2612.17107)|null|
+|**2026-12-10**|**The single-particle coherence witness in networks: exact classical bound and product-branch hierarchy**|Yang Xiang et.al.|[2612.15921](http://arxiv.org/abs/2612.15921)|null|
 |**2026-12-08**|**Genuinely nonlocal no-signaling measurements: quantum theory and beyond**|Hari Krishnan SV et.al.|[2612.13158](http://arxiv.org/abs/2612.13158)|null|
 |**2026-12-05**|**Sequential sharing of Bell nonlocality in continuous-variable systems**|Sudip Chakrabarty et.al.|[2612.08605](http://arxiv.org/abs/2612.08605)|null|
 |**2026-12-04**|**Device-Independent Conference Key Agreement via Tripartite Routed Bell Tests**|Xin Kuang et.al.|[2612.07326](http://arxiv.org/abs/2612.07326)|null|
@@ -1852,6 +1854,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Epileptic Seizure Classification Using Geometrical Heart Rate Variability Features and Machine Learning**|Seyedali Tabatabai Moghadam et.al.|[2612.16601](http://arxiv.org/abs/2612.16601)|null|
+|**2026-12-09**|**Killip-Simon Sum Rules at Infinite Spectral Multiplicity**|Badr Missaoui et.al.|[2612.15714](http://arxiv.org/abs/2612.15714)|null|
 |**2026-12-08**|**Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes**|Sergio Bengoechea et.al.|[2612.13489](http://arxiv.org/abs/2612.13489)|null|
 |**2026-12-08**|**Exemplar-Free Few-Shot Class-Incremental Learning with Frozen Statistics**|Vishal Thengane et.al.|[2612.13285](http://arxiv.org/abs/2612.13285)|null|
 |**2026-12-08**|**Bioaugmented remediation as an environmentally transmitted infection: Threshold dynamics and dosing control**|Arnav Krishnan et.al.|[2612.12998](http://arxiv.org/abs/2612.12998)|null|
@@ -2613,6 +2617,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Coherent-core simulation of out-of-time-order correlators**|Pablo Bermejo et.al.|[2612.17283](http://arxiv.org/abs/2612.17283)|null|
 |**2026-12-08**|**All Gates in the Two-Qutrit Dual-Unitary Hierarchy**|Mateo Cárdenes Wuttig et.al.|[2612.13676](http://arxiv.org/abs/2612.13676)|null|
 |**2026-12-08**|**Mesoscopic Dynamics under Broken Symmetries: From Quantum Chaos to Topological Whispering-Gallery Modes**|Tim Rudolph et.al.|[2612.13508](http://arxiv.org/abs/2612.13508)|null|
 |**2026-12-08**|**Microwave networks from random-matrix statistics to isoscattering non-isospectral graphs**|Afshin Akhshani et.al.|[2612.12875](http://arxiv.org/abs/2612.12875)|null|
@@ -3632,6 +3637,16 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-10**|**High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise**|Xinru Tang et.al.|[2612.17296](http://arxiv.org/abs/2612.17296)|null|
+|**2026-12-10**|**A General Framework for Decoding Equivalences**|Etienne Stock et.al.|[2612.17210](http://arxiv.org/abs/2612.17210)|null|
+|**2026-12-10**|**Robust thermal topological order in sound quantum codes**|Wojciech De Roeck et.al.|[2612.17064](http://arxiv.org/abs/2612.17064)|null|
+|**2026-12-10**|**Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction**|J. Chen et.al.|[2612.17014](http://arxiv.org/abs/2612.17014)|null|
+|**2026-12-10**|**Banana codes: High-Rate Planar Quantum Error Correction**|Yosi Atia et.al.|[2612.16538](http://arxiv.org/abs/2612.16538)|null|
+|**2026-12-10**|**Structure theorem and angle bound for transversal gates of quantum codes**|Koki Ehara et.al.|[2612.16341](http://arxiv.org/abs/2612.16341)|null|
+|**2026-12-10**|**Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information**|Ming-Yuan Liang et.al.|[2612.16311](http://arxiv.org/abs/2612.16311)|null|
+|**2026-12-10**|**Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations**|Remmy Zen et.al.|[2612.16200](http://arxiv.org/abs/2612.16200)|null|
+|**2026-12-10**|**Practical Streaming Decoding of Surface Codes on a Single CPU**|Riling Li et.al.|[2612.16049](http://arxiv.org/abs/2612.16049)|null|
+|**2026-12-10**|**Kibble-Zurek Scaling at Phase Transitions That Preserve Multipartite Entanglement**|Ximo Wang et.al.|[2612.15959](http://arxiv.org/abs/2612.15959)|null|
 |**2026-12-09**|**Distance-preserving surface code lattice surgery with $d$ intermodule Bell pairs**|Timo Hillmann et.al.|[2612.14126](http://arxiv.org/abs/2612.14126)|null|
 |**2026-12-07**|**HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy**|Suhas Vittal et.al.|[2612.12161](http://arxiv.org/abs/2612.12161)|null|
 |**2026-12-07**|**Low-overhead quantum memories with higher-weight stabilizers**|Zijian Liang et.al.|[2612.11714](http://arxiv.org/abs/2612.11714)|null|

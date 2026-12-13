@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.12
+## Updated on 2026.12.13
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -3637,6 +3637,10 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-11**|**HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling**|Ruochong Lin et.al.|[2612.17931](http://arxiv.org/abs/2612.17931)|null|
+|**2026-12-11**|**PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction**|Nicholas S. DiBrita et.al.|[2612.17800](http://arxiv.org/abs/2612.17800)|null|
+|**2026-12-10**|**XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits**|Alexandru Paler et.al.|[2612.17638](http://arxiv.org/abs/2612.17638)|null|
+|**2026-12-10**|**Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment**|Karrie Kah Yee Chey et.al.|[2612.17631](http://arxiv.org/abs/2612.17631)|null|
 |**2026-12-10**|**High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise**|Xinru Tang et.al.|[2612.17296](http://arxiv.org/abs/2612.17296)|null|
 |**2026-12-10**|**A General Framework for Decoding Equivalences**|Etienne Stock et.al.|[2612.17210](http://arxiv.org/abs/2612.17210)|null|
 |**2026-12-10**|**Robust thermal topological order in sound quantum codes**|Wojciech De Roeck et.al.|[2612.17064](http://arxiv.org/abs/2612.17064)|null|

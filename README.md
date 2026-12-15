@@ -16,6 +16,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Practical estimation of high-dimensionality in entanglement experiments**|Nicola D'Alessandro et.al.|[2612.22907](http://arxiv.org/abs/2612.22907)|null|
+|**2026-12-14**|**Partial Entanglement Swapping Network**|Kaushiki Mukherjee et.al.|[2612.21584](http://arxiv.org/abs/2612.21584)|null|
+|**2026-12-12**|**Exponential Parallel Repetition for All Multiplayer Games: An Exposition**|Kunal Mittal et.al.|[2612.19512](http://arxiv.org/abs/2612.19512)|null|
 |**2026-12-10**|**An alternative approach to nonlocality: The one-sided Bell polytope**|Anna Steffinlongo et.al.|[2612.17107](http://arxiv.org/abs/2612.17107)|null|
 |**2026-12-10**|**The single-particle coherence witness in networks: exact classical bound and product-branch hierarchy**|Yang Xiang et.al.|[2612.15921](http://arxiv.org/abs/2612.15921)|null|
 |**2026-12-08**|**Genuinely nonlocal no-signaling measurements: quantum theory and beyond**|Hari Krishnan SV et.al.|[2612.13158](http://arxiv.org/abs/2612.13158)|null|
@@ -1251,6 +1254,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**Macroscopic cutoff for a constrained switch chain**|Alexandra Kortchemski et.al.|[2612.19353](http://arxiv.org/abs/2612.19353)|null|
 |**2026-12-05**|**Compatibility Bounds for Strong Edge-Colouring of Bipartite Graphs**|Xiaolei Lu et.al.|[2612.09046](http://arxiv.org/abs/2612.09046)|null|
 |**2026-12-02**|**The action cost of information: A structural framework for quantum contextuality**|Maksym Altunin et.al.|[2612.07116](http://arxiv.org/abs/2612.07116)|null|
 |**2026-12-06**|**Intersections of standard invariants of commuting square subfactors**|Remus Nicoara et.al.|[2612.06034](http://arxiv.org/abs/2612.06034)|null|
@@ -1626,6 +1630,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Practical estimation of high-dimensionality in entanglement experiments**|Nicola D'Alessandro et.al.|[2612.22907](http://arxiv.org/abs/2612.22907)|null|
 |**2026-12-05**|**Can an energy gap difference optimize directional quantum steering harvesting near a BTZ black hole?**|Xiaobao Liu et.al.|[2612.08484](http://arxiv.org/abs/2612.08484)|null|
 |**2026-11-25**|**Robustness of network quantum steering under Hawking effect**|Wen-Mei Li et.al.|[2611.38048](http://arxiv.org/abs/2611.38048)|null|
 |**2026-11-17**|**Steerability in top quark decays at the LHC**|Tao Han et.al.|[2611.23368](http://arxiv.org/abs/2611.23368)|null|
@@ -1871,6 +1876,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-13**|**Exponential gaps and adaptivity--magic tradeoffs in distinguishing magic-free states**|Guoding Liu et.al.|[2612.20382](http://arxiv.org/abs/2612.20382)|null|
+|**2026-12-12**|**A vertex-edge energy formulation of geometrically exact quadrilateral shells: equivalence to director-based MITC4 elements, automatic differentiation, and verification by manufactured solutions**|Michael A. Kraus et.al.|[2612.19918](http://arxiv.org/abs/2612.19918)|null|
+|**2026-12-12**|**Linking Ionic Redistribution to Efficiency and Short-Circuit Current in Fast and Stabilized Current-Voltage Scans of Perovskite Solar Cells**|Shudi Jiao et.al.|[2612.19639](http://arxiv.org/abs/2612.19639)|null|
 |**2026-12-10**|**Epileptic Seizure Classification Using Geometrical Heart Rate Variability Features and Machine Learning**|Seyedali Tabatabai Moghadam et.al.|[2612.16601](http://arxiv.org/abs/2612.16601)|null|
 |**2026-12-09**|**Killip-Simon Sum Rules at Infinite Spectral Multiplicity**|Badr Missaoui et.al.|[2612.15714](http://arxiv.org/abs/2612.15714)|null|
 |**2026-12-08**|**Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes**|Sergio Bengoechea et.al.|[2612.13489](http://arxiv.org/abs/2612.13489)|null|
@@ -2636,6 +2644,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-13**|**Phase transitions from holography to spin glass via a spontaneous symmetry breaking in $d$ -commuting SYK model**|Ping Gao et.al.|[2612.20820](http://arxiv.org/abs/2612.20820)|null|
+|**2026-12-12**|**Late-time OTOCs of circuits with non-Abelian symmetries**|Yevgen Kotukh et.al.|[2612.20255](http://arxiv.org/abs/2612.20255)|null|
+|**2026-12-12**|**Spatiotemporal dynamics and chiral wavefront of local out-of-time-ordered correlators in discrete-time quantum walks**|Kaiyuan Cao et.al.|[2612.19687](http://arxiv.org/abs/2612.19687)|null|
 |**2026-12-10**|**Coherent-core simulation of out-of-time-order correlators**|Pablo Bermejo et.al.|[2612.17283](http://arxiv.org/abs/2612.17283)|null|
 |**2026-12-08**|**All Gates in the Two-Qutrit Dual-Unitary Hierarchy**|Mateo Cárdenes Wuttig et.al.|[2612.13676](http://arxiv.org/abs/2612.13676)|null|
 |**2026-12-08**|**Mesoscopic Dynamics under Broken Symmetries: From Quantum Chaos to Topological Whispering-Gallery Modes**|Tim Rudolph et.al.|[2612.13508](http://arxiv.org/abs/2612.13508)|null|
@@ -3658,6 +3669,16 @@
 |---|---|---|---|---|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-14**|**Low dimensional constructions to superadditivity of classical communication over quantum channels**|Hao-Chung Cheng et.al.|[2612.22733](http://arxiv.org/abs/2612.22733)|null|
+|**2026-12-14**|**Demonstration of low-overhead logical operations on a bivariate bicycle code**|Gongyu Liu et.al.|[2612.22522](http://arxiv.org/abs/2612.22522)|null|
+|**2026-12-14**|**Fault-tolerant single-shot quantum error correction under general local circuit noise**|Yuanchen Zhao et.al.|[2612.22323](http://arxiv.org/abs/2612.22323)|null|
+|**2026-12-14**|**Binary Self-Dual Cyclic Codes with Improved Minimum Distances Beyond the Square-Root Bound**|Qin Du et.al.|[2612.22015](http://arxiv.org/abs/2612.22015)|null|
+|**2026-12-13**|**Nishimori-Calibrated Decoding Cascades for Topological Quantum Codes**|Tao Chen et.al.|[2612.20553](http://arxiv.org/abs/2612.20553)|null|
+|**2026-12-12**|**PandoraZX: Scalable ZX-Calculus Simplification for Fault-Tolerant Quantum Compilation**|Leo Niemikallio et.al.|[2612.20011](http://arxiv.org/abs/2612.20011)|null|
+|**2026-12-12**|**The minimum distance of double circulant cubic residue codes**|Wanchu Ma et.al.|[2612.19877](http://arxiv.org/abs/2612.19877)|null|
+|**2026-12-12**|**Impure Quantum Locally Recoverable Codes from Multi-Level Affine Variety Codes on Products of Curves**|Carlos Galindo et.al.|[2612.19804](http://arxiv.org/abs/2612.19804)|null|
+|**2026-12-12**|**A Continuously Reloaded Alkali--Alkaline-Earth Atom Array**|Yi J. Zhu et.al.|[2612.19591](http://arxiv.org/abs/2612.19591)|null|
+|**2026-12-11**|**Optimal bounds on permutation-invariant quantum error-correcting codes**|Thomas van Meer et.al.|[2612.19024](http://arxiv.org/abs/2612.19024)|null|
 |**2026-12-11**|**HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling**|Ruochong Lin et.al.|[2612.17931](http://arxiv.org/abs/2612.17931)|null|
 |**2026-12-11**|**PanDEMonium: Parallel Perturbed Detector Error Models for Fast and Accurate Decoding in Quantum Error Correction**|Nicholas S. DiBrita et.al.|[2612.17800](http://arxiv.org/abs/2612.17800)|null|
 |**2026-12-10**|**XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits**|Alexandru Paler et.al.|[2612.17638](http://arxiv.org/abs/2612.17638)|null|

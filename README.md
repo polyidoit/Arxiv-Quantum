@@ -3685,6 +3685,7 @@
 |---|---|---|---|---|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-16**|**Magic gates below the color code threshold**|Sivaprasad Omanakuttan et.al.|[2612.27134](http://arxiv.org/abs/2612.27134)|null|
 |**2026-12-16**|**Depth-Optimal Coherent Encoding of Good Quantum LDPC Codes**|Lin Zhu et.al.|[2612.26879](http://arxiv.org/abs/2612.26879)|null|
 |**2026-12-16**|**Clifford simulator for quantum error correction under non-Pauli device noise**|Manav Seksaria et.al.|[2612.26838](http://arxiv.org/abs/2612.26838)|null|
 |**2026-12-16**|**Predicting Bivariate Bicycle Code Performance**|Colin Krawchuk et.al.|[2612.26797](http://arxiv.org/abs/2612.26797)|null|

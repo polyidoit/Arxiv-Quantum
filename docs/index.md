@@ -8,7 +8,7 @@ layout: default
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-17**|**Capibara.jl: A user-friendly Julia package for two-qubit steering and Bell nonlocality**|Lucas E. A. Porto et.al.|[2612.28059](http://arxiv.org/abs/2612.28059)|null|
-|**2026-12-16**|**Distillability Implies Many-Copy Bell Nonlocality**|Yu-Xuan Zhang et.al.|[2612.26335](http://arxiv.org/abs/2612.26335)|null|
+|**2026-12-17**|**Distillability Implies Many-Copy Bell Nonlocality**|Yu-Xuan Zhang et.al.|[2612.26335](http://arxiv.org/abs/2612.26335)|null|
 |**2026-12-16**|**Synchronous Certification of Bell Nonlocality and State-Independent Contextuality under Measurement Disturbance**|Xianmou Wang et.al.|[2612.25993](http://arxiv.org/abs/2612.25993)|null|
 |**2026-12-15**|**Schmidt rank and the attainment of maximal Bell violations**|Yang-Guang Yang et.al.|[2612.25533](http://arxiv.org/abs/2612.25533)|null|
 |**2026-12-15**|**A Telecom Photon-Pair Source from a PPLN Micro-Ring Resonator for Quantum Networks**|J. Petrovic et.al.|[2612.25427](http://arxiv.org/abs/2612.25427)|null|
@@ -1247,6 +1247,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Simultaneous state splitting and decoding-window certification for constrained coding, with applications to DNA data storage**|Naghmeh Akhavan et.al.|[2612.29334](http://arxiv.org/abs/2612.29334)|null|
+|**2026-12-17**|**Structure-preserving schemes for Fokker-Planck equations with superlinear drift: relaxation to equilibrium and condensation**|Horacio Tettamanti et.al.|[2612.28915](http://arxiv.org/abs/2612.28915)|null|
 |**2026-12-15**|**Exact information-energy cost of CHSH nonlocality and KCBS contextuality**|G. Baris Bagci et.al.|[2612.25405](http://arxiv.org/abs/2612.25405)|null|
 |**2026-12-14**|**Understanding Pareto Compliant Quality Indicators via Axiomatic Analysis**|Maximilian T. Wittmann et.al.|[2612.23361](http://arxiv.org/abs/2612.23361)|null|
 |**2026-12-11**|**Macroscopic cutoff for a constrained switch chain**|Alexandra Kortchemski et.al.|[2612.19353](http://arxiv.org/abs/2612.19353)|null|
@@ -3668,6 +3670,13 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-17**|**Algebraic structures from lattice surgery on Hopf-algebra surface codes**|Da-Chuan Lu et.al.|[2612.29440](http://arxiv.org/abs/2612.29440)|null|
+|**2026-12-17**|**Information-Optimal Correlated Decoding of Quantum LDPC Codes**|Zac Tobias et.al.|[2612.29412](http://arxiv.org/abs/2612.29412)|null|
+|**2026-12-17**|**The price of reversing unknown quantum noise**|Chenxu Li et.al.|[2612.29409](http://arxiv.org/abs/2612.29409)|null|
+|**2026-12-17**|**Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes**|Stergios Koutsioumpas et.al.|[2612.29357](http://arxiv.org/abs/2612.29357)|null|
+|**2026-12-17**|**Classification of quantum codes from symmetry and duality**|Alexander Essery et.al.|[2612.29331](http://arxiv.org/abs/2612.29331)|null|
+|**2026-12-17**|**Symplectic Group-Algebra Quantum LDPC Codes Beyond the CSS Barrier**|Xinyang Yu et.al.|[2612.29199](http://arxiv.org/abs/2612.29199)|null|
+|**2026-12-17**|**Finite squeezing analysis of all-Gaussian universality with the Gottesman-Kitaev-Preskill code**|Eduardo Bardales España et.al.|[2612.28871](http://arxiv.org/abs/2612.28871)|null|
 |**2026-12-17**|**Comp-BP: a high-accuracy belief propagation decoder for real-time decoding of quantum stabilizer codes**|Zhengzhong Yi et.al.|[2612.28246](http://arxiv.org/abs/2612.28246)|null|
 |**2026-12-17**|**Diting: Improved Correlated Matching with High Accuracy for Surface Codes**|Zhengzhong Yi et.al.|[2612.28191](http://arxiv.org/abs/2612.28191)|null|
 |**2026-12-17**|**Many-Worlds Quantum Fault Tolerance: Noise Model and Finite-Threshold Theorem**|Guo Zhang et.al.|[2612.28012](http://arxiv.org/abs/2612.28012)|null|

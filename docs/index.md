@@ -2,11 +2,12 @@
 layout: default
 ---
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Capibara.jl: A user-friendly Julia package for two-qubit steering and Bell nonlocality**|Lucas E. A. Porto et.al.|[2612.28059](http://arxiv.org/abs/2612.28059)|null|
 |**2026-12-16**|**Distillability Implies Many-Copy Bell Nonlocality**|Yu-Xuan Zhang et.al.|[2612.26335](http://arxiv.org/abs/2612.26335)|null|
 |**2026-12-16**|**Synchronous Certification of Bell Nonlocality and State-Independent Contextuality under Measurement Disturbance**|Xianmou Wang et.al.|[2612.25993](http://arxiv.org/abs/2612.25993)|null|
 |**2026-12-15**|**Schmidt rank and the attainment of maximal Bell violations**|Yang-Guang Yang et.al.|[2612.25533](http://arxiv.org/abs/2612.25533)|null|
@@ -1622,6 +1623,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Spatial EPR steering in spontaneous parametric down-conversion beyond the double-Gaussian approximation**|Emil K. F. Donkersloot et.al.|[2612.27361](http://arxiv.org/abs/2612.27361)|null|
 |**2026-12-16**|**Satellite-based quantum steering with continuous variables**|Qianqian Liu et.al.|[2612.25793](http://arxiv.org/abs/2612.25793)|null|
 |**2026-12-14**|**Practical estimation of high-dimensionality in entanglement experiments**|Nicola D'Alessandro et.al.|[2612.22907](http://arxiv.org/abs/2612.22907)|null|
 |**2026-12-05**|**Can an energy gap difference optimize directional quantum steering harvesting near a BTZ black hole?**|Xiaobao Liu et.al.|[2612.08484](http://arxiv.org/abs/2612.08484)|null|
@@ -1867,7 +1869,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-15**|**A Matrix-Free Fixed-Stress Solver for Large-Scale Linear Biot Poromechanics**|Junxiang Wang et.al.|[2612.24192](http://arxiv.org/abs/2612.24192)|null|
+|**2026-12-17**|**TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes**|Shuo Jin et.al.|[2612.28023](http://arxiv.org/abs/2612.28023)|null|
+|**2026-12-16**|**A Matrix-Free Fixed-Stress Solver for Large-Scale Linear Biot Poromechanics**|Junxiang Wang et.al.|[2612.24192](http://arxiv.org/abs/2612.24192)|null|
 |**2026-12-13**|**Exponential gaps and adaptivity--magic tradeoffs in distinguishing magic-free states**|Guoding Liu et.al.|[2612.20382](http://arxiv.org/abs/2612.20382)|null|
 |**2026-12-12**|**A vertex-edge energy formulation of geometrically exact quadrilateral shells: equivalence to director-based MITC4 elements, automatic differentiation, and verification by manufactured solutions**|Michael A. Kraus et.al.|[2612.19918](http://arxiv.org/abs/2612.19918)|null|
 |**2026-12-12**|**Linking Ionic Redistribution to Efficiency and Short-Circuit Current in Fast and Stabilized Current-Voltage Scans of Perovskite Solar Cells**|Shudi Jiao et.al.|[2612.19639](http://arxiv.org/abs/2612.19639)|null|
@@ -2634,6 +2637,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Quantum chaos in two-dimensional constrained systems with subsystem symmetries**|Akshay Panda et.al.|[2612.27851](http://arxiv.org/abs/2612.27851)|null|
 |**2026-12-16**|**Black Hole Greybody Factors as Fermi-Dirac from Quantum Chaos**|Dimitrios Giataganas et.al.|[2612.26011](http://arxiv.org/abs/2612.26011)|null|
 |**2026-12-15**|**Broadening of the Quantum Butterfly Front Near Maximal Chaos**|Shiyong Guo et.al.|[2612.25322](http://arxiv.org/abs/2612.25322)|null|
 |**2026-12-15**|**Krylov Complexity of Wilson Loops: From Scalar Fields to Yang-Mills Theory**|Tomer Hadad et.al.|[2612.25118](http://arxiv.org/abs/2612.25118)|null|
@@ -3664,6 +3668,9 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-17**|**Comp-BP: a high-accuracy belief propagation decoder for real-time decoding of quantum stabilizer codes**|Zhengzhong Yi et.al.|[2612.28246](http://arxiv.org/abs/2612.28246)|null|
+|**2026-12-17**|**Diting: Improved Correlated Matching with High Accuracy for Surface Codes**|Zhengzhong Yi et.al.|[2612.28191](http://arxiv.org/abs/2612.28191)|null|
+|**2026-12-17**|**Many-Worlds Quantum Fault Tolerance: Noise Model and Finite-Threshold Theorem**|Guo Zhang et.al.|[2612.28012](http://arxiv.org/abs/2612.28012)|null|
 |**2026-12-16**|**Magic gates below the color code threshold**|Sivaprasad Omanakuttan et.al.|[2612.27134](http://arxiv.org/abs/2612.27134)|null|
 |**2026-12-16**|**Depth-Optimal Coherent Encoding of Good Quantum LDPC Codes**|Lin Zhu et.al.|[2612.26879](http://arxiv.org/abs/2612.26879)|null|
 |**2026-12-16**|**Clifford simulator for quantum error correction under non-Pauli device noise**|Manav Seksaria et.al.|[2612.26838](http://arxiv.org/abs/2612.26838)|null|

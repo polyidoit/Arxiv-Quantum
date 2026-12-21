@@ -1,4 +1,4 @@
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -16,6 +16,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Self-testing all two-qubit Pauli observables from fully nonlocal correlations, with applications to randomness and entanglement certification**|Barnik Bhaumik et.al.|[2612.30208](http://arxiv.org/abs/2612.30208)|null|
+|**2026-12-18**|**Bipartite Nonsignalling Resources and Tripartite Quantum States Are Not Universal for Tripartite Nonsignalling Correlations**|Claude Crépeau et.al.|[2612.29974](http://arxiv.org/abs/2612.29974)|null|
 |**2026-12-17**|**Capibara.jl: A user-friendly Julia package for two-qubit steering and Bell nonlocality**|Lucas E. A. Porto et.al.|[2612.28059](http://arxiv.org/abs/2612.28059)|null|
 |**2026-12-17**|**Distillability Implies Many-Copy Bell Nonlocality**|Yu-Xuan Zhang et.al.|[2612.26335](http://arxiv.org/abs/2612.26335)|null|
 |**2026-12-16**|**Synchronous Certification of Bell Nonlocality and State-Independent Contextuality under Measurement Disturbance**|Xianmou Wang et.al.|[2612.25993](http://arxiv.org/abs/2612.25993)|null|
@@ -877,7 +879,7 @@
 |**2016-04-06**|**Genuinely multipartite entangled quantum states with fully local hidden variable models and hidden multipartite nonlocality**|Joseph Bowles et.al.|[1511.08401](http://arxiv.org/abs/1511.08401)|null|
 |**2015-01-13**|**Bell Inequality and Many-Worlds Interpretation**|Lev Vaidman et.al.|[1501.02691](http://arxiv.org/abs/1501.02691)|null|
 
-<p align=right>(<a href=#Updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
 
 ## Quantum causal model
 
@@ -1254,7 +1256,7 @@
 |**2020-03-04**|**Thermodynamics of Quantum Causal Models: An Inclusive, Hamiltonian Approach**|Philipp Strasberg et.al.|[1911.01730](http://arxiv.org/abs/1911.01730)|null|
 |**2019-11-25**|**Quantum Causal Influence**|Jordan Cotler et.al.|[1811.05485](http://arxiv.org/abs/1811.05485)|null|
 
-<p align=right>(<a href=#Updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
 
 ## Quantum contextuality
 
@@ -1634,7 +1636,7 @@
 |**2016-02-17**|**Some Examples of Contextuality in Physics: Implications to Quantum Cognition**|J. Acacio de Barros et.al.|[1512.00033](http://arxiv.org/abs/1512.00033)|null|
 |**2014-09-30**|**An order-theoretic quantification of contextuality**|Ian T. Durham et.al.|[1409.6643](http://arxiv.org/abs/1409.6643)|null|
 
-<p align=right>(<a href=#Updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
 
 ## Quantum steering
 
@@ -1882,7 +1884,7 @@
 |**2014-02-18**|**Genuine multipartite Einstein-Podolsky-Rosen steering**|Q. Y. He et.al.|[1212.2270](http://arxiv.org/abs/1212.2270)|null|
 |**2011-01-26**|**Experimental EPR-Steering of Bell-local States**|D. J. Saunders et.al.|[0909.0805](http://arxiv.org/abs/0909.0805)|null|
 
-<p align=right>(<a href=#Updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
 
 ## Resource theory
 
@@ -2652,7 +2654,7 @@
 |**2019-05-01**|**Resource theory of quantum thermodynamics: Thermal operations and Second Laws**|Nelly Ng et.al.|[1805.09564](http://arxiv.org/abs/1805.09564)|null|
 |**2016-12-28**|**Relative submajorization and its use in quantum resource theories**|Joseph M. Renes et.al.|[1510.03695](http://arxiv.org/abs/1510.03695)|null|
 
-<p align=right>(<a href=#Updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
 
 ## Quantum chaos and information scrambling
 
@@ -3683,7 +3685,7 @@
 |**2024-01-25**|**Scrambling Dynamics and Out-of-Time Ordered Correlators in Quantum Many-Body Systems: a Tutorial**|Shenglong Xu et.al.|[2202.07060](http://arxiv.org/abs/2202.07060)|null|
 |**2022-10-04**|**Entanglement dynamics in hybrid quantum circuits**|Andrew C. Potter et.al.|[2111.08018](http://arxiv.org/abs/2111.08018)|null|
 
-<p align=right>(<a href=#Updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
 
 ## Quantum error-correction code
 
@@ -3691,6 +3693,11 @@
 |---|---|---|---|---|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-18**|**Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes**|Xiaotian Nie et.al.|[2612.30517](http://arxiv.org/abs/2612.30517)|null|
+|**2026-12-18**|**Scaling and Performance Limits of Distributed Surface Codes with Sparse Interconnects and Explicit Leakage**|Xianglun Ma et.al.|[2612.30444](http://arxiv.org/abs/2612.30444)|null|
+|**2026-12-18**|**A scaling law for logical gate error in color codes**|Ziqing Guo et.al.|[2612.29986](http://arxiv.org/abs/2612.29986)|null|
+|**2026-12-18**|**New classes of n-to-1 mappings over finite fields and their applications in linear codes**|Ziling Heng et.al.|[2612.29855](http://arxiv.org/abs/2612.29855)|null|
+|**2026-12-17**|**Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX**|Paige Raun et.al.|[2612.29725](http://arxiv.org/abs/2612.29725)|null|
 |**2026-12-17**|**Algebraic structures from lattice surgery on Hopf-algebra surface codes**|Da-Chuan Lu et.al.|[2612.29440](http://arxiv.org/abs/2612.29440)|null|
 |**2026-12-17**|**Information-Optimal Correlated Decoding of Quantum LDPC Codes**|Zac Tobias et.al.|[2612.29412](http://arxiv.org/abs/2612.29412)|null|
 |**2026-12-17**|**The price of reversing unknown quantum noise**|Chenxu Li et.al.|[2612.29409](http://arxiv.org/abs/2612.29409)|null|
@@ -6596,5 +6603,5 @@
 |**2020-04-02**|**Parallelized quantum error correction with fracton topological codes**|Benjamin J. Brown et.al.|[1901.08061](http://arxiv.org/abs/1901.08061)|null|
 |**2023-08-21**|**Graphical Structures for Design and Verification of Quantum Error Correction**|Nicholas Chancellor et.al.|[1611.08012](http://arxiv.org/abs/1611.08012)|null|
 
-<p align=right>(<a href=#Updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
 

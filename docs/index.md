@@ -2,11 +2,13 @@
 layout: default
 ---
 
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Self-testing all two-qubit Pauli observables from fully nonlocal correlations, with applications to randomness and entanglement certification**|Barnik Bhaumik et.al.|[2612.30208](http://arxiv.org/abs/2612.30208)|null|
+|**2026-12-18**|**Bipartite Nonsignalling Resources and Tripartite Quantum States Are Not Universal for Tripartite Nonsignalling Correlations**|Claude Crépeau et.al.|[2612.29974](http://arxiv.org/abs/2612.29974)|null|
 |**2026-12-17**|**Capibara.jl: A user-friendly Julia package for two-qubit steering and Bell nonlocality**|Lucas E. A. Porto et.al.|[2612.28059](http://arxiv.org/abs/2612.28059)|null|
 |**2026-12-17**|**Distillability Implies Many-Copy Bell Nonlocality**|Yu-Xuan Zhang et.al.|[2612.26335](http://arxiv.org/abs/2612.26335)|null|
 |**2026-12-16**|**Synchronous Certification of Bell Nonlocality and State-Independent Contextuality under Measurement Disturbance**|Xianmou Wang et.al.|[2612.25993](http://arxiv.org/abs/2612.25993)|null|
@@ -3670,6 +3672,11 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-18**|**Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes**|Xiaotian Nie et.al.|[2612.30517](http://arxiv.org/abs/2612.30517)|null|
+|**2026-12-18**|**Scaling and Performance Limits of Distributed Surface Codes with Sparse Interconnects and Explicit Leakage**|Xianglun Ma et.al.|[2612.30444](http://arxiv.org/abs/2612.30444)|null|
+|**2026-12-18**|**A scaling law for logical gate error in color codes**|Ziqing Guo et.al.|[2612.29986](http://arxiv.org/abs/2612.29986)|null|
+|**2026-12-18**|**New classes of n-to-1 mappings over finite fields and their applications in linear codes**|Ziling Heng et.al.|[2612.29855](http://arxiv.org/abs/2612.29855)|null|
+|**2026-12-17**|**Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX**|Paige Raun et.al.|[2612.29725](http://arxiv.org/abs/2612.29725)|null|
 |**2026-12-17**|**Algebraic structures from lattice surgery on Hopf-algebra surface codes**|Da-Chuan Lu et.al.|[2612.29440](http://arxiv.org/abs/2612.29440)|null|
 |**2026-12-17**|**Information-Optimal Correlated Decoding of Quantum LDPC Codes**|Zac Tobias et.al.|[2612.29412](http://arxiv.org/abs/2612.29412)|null|
 |**2026-12-17**|**The price of reversing unknown quantum noise**|Chenxu Li et.al.|[2612.29409](http://arxiv.org/abs/2612.29409)|null|

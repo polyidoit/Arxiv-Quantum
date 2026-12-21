@@ -22,7 +22,7 @@
 |**2026-12-17**|**Distillability Implies Many-Copy Bell Nonlocality**|Yu-Xuan Zhang et.al.|[2612.26335](http://arxiv.org/abs/2612.26335)|null|
 |**2026-12-16**|**Synchronous Certification of Bell Nonlocality and State-Independent Contextuality under Measurement Disturbance**|Xianmou Wang et.al.|[2612.25993](http://arxiv.org/abs/2612.25993)|null|
 |**2026-12-15**|**Schmidt rank and the attainment of maximal Bell violations**|Yang-Guang Yang et.al.|[2612.25533](http://arxiv.org/abs/2612.25533)|null|
-|**2026-12-15**|**A Telecom Photon-Pair Source from a PPLN Micro-Ring Resonator for Quantum Networks**|J. Petrovic et.al.|[2612.25427](http://arxiv.org/abs/2612.25427)|null|
+|**2026-12-18**|**A Telecom Photon-Pair Source from a PPLN Micro-Ring Resonator for Quantum Networks**|J. Petrovic et.al.|[2612.25427](http://arxiv.org/abs/2612.25427)|null|
 |**2026-12-15**|**All Distillable States are Multi-Copy Bell Nonlocal**|Victor Barizien et.al.|[2612.24527](http://arxiv.org/abs/2612.24527)|null|
 |**2026-12-14**|**Practical estimation of high-dimensionality in entanglement experiments**|Nicola D'Alessandro et.al.|[2612.22907](http://arxiv.org/abs/2612.22907)|null|
 |**2026-12-14**|**Partial Entanglement Swapping Network**|Kaushiki Mukherjee et.al.|[2612.21584](http://arxiv.org/abs/2612.21584)|null|
@@ -885,6 +885,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Three-Time Predictability and Quantum Random Number Generators**|Francesco Carli et.al.|[2612.31219](http://arxiv.org/abs/2612.31219)|null|
 |**2026-12-08**|**Testing temporal order, memory, and entanglement with quantum states over spacetime**|Seok Hyung Lie et.al.|[2612.13442](http://arxiv.org/abs/2612.13442)|null|
 |**2026-12-02**|**Genuine advantages of coherent feedback-control in quantum metrology**|Leonardo S. V. Santos et.al.|[2612.04655](http://arxiv.org/abs/2612.04655)|null|
 |**2026-12-01**|**Approaching the Luders bound of the Leggett-Garg inequality with near-maximal atmospheric leptonic mixing**|Son Cao et.al.|[2612.02883](http://arxiv.org/abs/2612.02883)|null|
@@ -1890,6 +1891,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining**|Honglin Li et.al.|[2612.31108](http://arxiv.org/abs/2612.31108)|null|
 |**2026-12-17**|**TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes**|Shuo Jin et.al.|[2612.28023](http://arxiv.org/abs/2612.28023)|null|
 |**2026-12-16**|**A Matrix-Free Fixed-Stress Solver for Large-Scale Linear Biot Poromechanics**|Junxiang Wang et.al.|[2612.24192](http://arxiv.org/abs/2612.24192)|null|
 |**2026-12-13**|**Exponential gaps and adaptivity--magic tradeoffs in distinguishing magic-free states**|Guoding Liu et.al.|[2612.20382](http://arxiv.org/abs/2612.20382)|null|
@@ -2660,6 +2662,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Spectral chaos in discrete classical systems**|Pavel Orlov et.al.|[2612.31305](http://arxiv.org/abs/2612.31305)|null|
+|**2026-12-18**|**Long-Time Spectral Signatures of Dissipative Quantum Chaos**|Kohei Kawabata et.al.|[2612.30504](http://arxiv.org/abs/2612.30504)|null|
 |**2026-12-17**|**Quantum chaos in two-dimensional constrained systems with subsystem symmetries**|Akshay Panda et.al.|[2612.27851](http://arxiv.org/abs/2612.27851)|null|
 |**2026-12-16**|**Black Hole Greybody Factors as Fermi-Dirac from Quantum Chaos**|Dimitrios Giataganas et.al.|[2612.26011](http://arxiv.org/abs/2612.26011)|null|
 |**2026-12-15**|**Broadening of the Quantum Butterfly Front Near Maximal Chaos**|Shiyong Guo et.al.|[2612.25322](http://arxiv.org/abs/2612.25322)|null|
@@ -3693,6 +3697,9 @@
 |---|---|---|---|---|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-18**|**Flexible quantum error correction in silicon**| IBM Silicon Spin Qubit Team et.al.|[2612.31343](http://arxiv.org/abs/2612.31343)|null|
+|**2026-12-18**|**Practical Quantum Error Correction Decoding with Neutral-Atom Loss**|Ryan Liu et.al.|[2612.30843](http://arxiv.org/abs/2612.30843)|null|
+|**2026-12-18**|**Singleton Bounds and Optimal Stabilizer Constructions for Quantum Rank-Metric Codes**|Ryutaroh Matsumoto et.al.|[2612.30645](http://arxiv.org/abs/2612.30645)|null|
 |**2026-12-18**|**Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes**|Xiaotian Nie et.al.|[2612.30517](http://arxiv.org/abs/2612.30517)|null|
 |**2026-12-18**|**Scaling and Performance Limits of Distributed Surface Codes with Sparse Interconnects and Explicit Leakage**|Xianglun Ma et.al.|[2612.30444](http://arxiv.org/abs/2612.30444)|null|
 |**2026-12-18**|**A scaling law for logical gate error in color codes**|Ziqing Guo et.al.|[2612.29986](http://arxiv.org/abs/2612.29986)|null|

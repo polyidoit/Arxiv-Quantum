@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -3676,6 +3676,9 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-20**|**Improved Quantum Stabilizer Codes From Bivariate Polynomials and Trace Maps**|Yang Li et.al.|[2612.33468](http://arxiv.org/abs/2612.33468)|null|
+|**2026-12-20**|**Generalized Bicycle Codes and Logical Gates on Spin-Qubit Railways**|Arun John Moncy et.al.|[2612.32961](http://arxiv.org/abs/2612.32961)|null|
+|**2026-12-19**|**Gauge-invariant codes and memory-aware decoding for a seven-dimensional SU(3) vertex-constraint model**|Daming Li et.al.|[2612.32151](http://arxiv.org/abs/2612.32151)|null|
 |**2026-12-18**|**Flexible quantum error correction in silicon**| IBM Silicon Spin Qubit Team et.al.|[2612.31343](http://arxiv.org/abs/2612.31343)|null|
 |**2026-12-18**|**Practical Quantum Error Correction Decoding with Neutral-Atom Loss**|Ryan Liu et.al.|[2612.30843](http://arxiv.org/abs/2612.30843)|null|
 |**2026-12-18**|**Singleton Bounds and Optimal Stabilizer Constructions for Quantum Rank-Metric Codes**|Ryutaroh Matsumoto et.al.|[2612.30645](http://arxiv.org/abs/2612.30645)|null|

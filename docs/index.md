@@ -7,6 +7,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-20**|**Correlated true randomness and the EPR criterion of reality: Reply to Sienicki and Sienicki**|Roman Schnabel et.al.|[2612.33571](http://arxiv.org/abs/2612.33571)|null|
+|**2026-12-19**|**Device independent quantum key activation with nonlocality dilution**|Subhendu B. Ghosh et.al.|[2612.32305](http://arxiv.org/abs/2612.32305)|null|
+|**2026-12-19**|**A journey through the Bell--CHSH inequality in Quantum Field Theory**|M. S. Guimaraes et.al.|[2612.32097](http://arxiv.org/abs/2612.32097)|null|
+|**2026-12-19**|**Curvature-modified Bell's inequality**|David H. Oaknin et.al.|[2612.31784](http://arxiv.org/abs/2612.31784)|null|
+|**2026-12-18**|**Prescribing Bell Nonlocality of Wild Pure States with Fixed Marginals**|Huayu Liu et.al.|[2612.31712](http://arxiv.org/abs/2612.31712)|null|
 |**2026-12-18**|**Self-testing all two-qubit Pauli observables from fully nonlocal correlations, with applications to randomness and entanglement certification**|Barnik Bhaumik et.al.|[2612.30208](http://arxiv.org/abs/2612.30208)|null|
 |**2026-12-18**|**Bipartite Nonsignalling Resources and Tripartite Quantum States Are Not Universal for Tripartite Nonsignalling Correlations**|Claude Crépeau et.al.|[2612.29974](http://arxiv.org/abs/2612.29974)|null|
 |**2026-12-17**|**Capibara.jl: A user-friendly Julia package for two-qubit steering and Bell nonlocality**|Lucas E. A. Porto et.al.|[2612.28059](http://arxiv.org/abs/2612.28059)|null|
@@ -874,6 +879,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**Fractional scaling and time crystal solution in quantum comb model**|Alexander Iomin et.al.|[2612.35108](http://arxiv.org/abs/2612.35108)|null|
 |**2026-12-18**|**Three-Time Predictability and Quantum Random Number Generators**|Francesco Carli et.al.|[2612.31219](http://arxiv.org/abs/2612.31219)|null|
 |**2026-12-08**|**Testing temporal order, memory, and entanglement with quantum states over spacetime**|Seok Hyung Lie et.al.|[2612.13442](http://arxiv.org/abs/2612.13442)|null|
 |**2026-12-02**|**Genuine advantages of coherent feedback-control in quantum metrology**|Leonardo S. V. Santos et.al.|[2612.04655](http://arxiv.org/abs/2612.04655)|null|
@@ -882,7 +888,7 @@ layout: default
 |**2026-11-29**|**Modular tomography of perturbative quantum causal shadows II: Local positivity**|Liangyu Chen et.al.|[2611.39791](http://arxiv.org/abs/2611.39791)|null|
 |**2026-11-29**|**Modular tomography of perturbative quantum causal shadows I: Averaged positivity**|Liangyu Chen et.al.|[2611.39785](http://arxiv.org/abs/2611.39785)|null|
 |**2026-11-17**|**Quantum Causal Compatibility from Spatiotemporal Correlations**|Ya-Xi Ban et.al.|[2611.22156](http://arxiv.org/abs/2611.22156)|null|
-|**2026-11-14**|**Quantum Dynamics of Dynamics**|Takano Taira et.al.|[2611.19265](http://arxiv.org/abs/2611.19265)|null|
+|**2026-12-20**|**Quantum Dynamics of Dynamics**|Takano Taira et.al.|[2611.19265](http://arxiv.org/abs/2611.19265)|null|
 |**2026-11-12**|**Probing Spatiotemporal Quantum Correlations with Two-Qubit Relaxometry**|Christina Psaroudaki et.al.|[2611.17509](http://arxiv.org/abs/2611.17509)|null|
 |**2026-11-12**|**Probing the extreme quantum violation of the Leggett-Garg inequality**|Akarshit Baranwal et.al.|[2611.16401](http://arxiv.org/abs/2611.16401)|null|
 |**2026-11-05**|**Density kernel and temporal quantum information probes in double-scaled SYK**|Johanna Erdmenger et.al.|[2611.08592](http://arxiv.org/abs/2611.08592)|null|
@@ -1874,6 +1880,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**Can Both Parties Get Richer? A Theory for the Trade of Quantum Resources**|Dhruv Baheti et.al.|[2612.35360](http://arxiv.org/abs/2612.35360)|null|
+|**2026-12-21**|**Replica theory of quantum resource-induced deep thermalization transitions**|Xiaozhou Feng et.al.|[2612.33871](http://arxiv.org/abs/2612.33871)|null|
 |**2026-12-18**|**Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining**|Honglin Li et.al.|[2612.31108](http://arxiv.org/abs/2612.31108)|null|
 |**2026-12-17**|**TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes**|Shuo Jin et.al.|[2612.28023](http://arxiv.org/abs/2612.28023)|null|
 |**2026-12-16**|**A Matrix-Free Fixed-Stress Solver for Large-Scale Linear Biot Poromechanics**|Junxiang Wang et.al.|[2612.24192](http://arxiv.org/abs/2612.24192)|null|
@@ -2643,6 +2651,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**Brickwork circuits are approximate unitary 2-designs in logarithmic depth**|Slimane Thabet et.al.|[2612.34759](http://arxiv.org/abs/2612.34759)|null|
+|**2026-12-21**|**OTOC of Scalar Field Theory and Superfluid**|Wung-Hong Huang et.al.|[2612.34381](http://arxiv.org/abs/2612.34381)|null|
 |**2026-12-18**|**Spectral chaos in discrete classical systems**|Pavel Orlov et.al.|[2612.31305](http://arxiv.org/abs/2612.31305)|null|
 |**2026-12-18**|**Long-Time Spectral Signatures of Dissipative Quantum Chaos**|Kohei Kawabata et.al.|[2612.30504](http://arxiv.org/abs/2612.30504)|null|
 |**2026-12-17**|**Quantum chaos in two-dimensional constrained systems with subsystem symmetries**|Akshay Panda et.al.|[2612.27851](http://arxiv.org/abs/2612.27851)|null|
@@ -3676,6 +3686,16 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-21**|**Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks**|Surabhi Luthra et.al.|[2612.35472](http://arxiv.org/abs/2612.35472)|null|
+|**2026-12-21**|**Envelope-BP for delayed erasure decoding in high-rate quantum LDPC codes**|Yuchen Guo et.al.|[2612.35183](http://arxiv.org/abs/2612.35183)|null|
+|**2026-12-21**|**Low-latency surface-code decoding on an FPGA with local sparse matching and neural network fallback**|Ziqi Li et.al.|[2612.35166](http://arxiv.org/abs/2612.35166)|null|
+|**2026-12-21**|**GPU-Based Sieving-GRAND for qLDPC Codes**|Carolina Boavida et.al.|[2612.35136](http://arxiv.org/abs/2612.35136)|null|
+|**2026-12-21**|**Theseus: An end-to-end architecture for continuously operating fault-tolerant neutral-atom quantum memory**|Adrian Skasberg Aasen et.al.|[2612.35071](http://arxiv.org/abs/2612.35071)|null|
+|**2026-12-21**|**FEED: free energy estimator for decoding qLDPC codes under circuit-level noise**|Mingxin He et.al.|[2612.35012](http://arxiv.org/abs/2612.35012)|null|
+|**2026-12-21**|**Optimal asymmetric quantum MDS codes and maximum subfield distance codes**|Umberto Martínez-Peñas et.al.|[2612.34629](http://arxiv.org/abs/2612.34629)|null|
+|**2026-12-21**|**Syndrome-Verified Neural Pre-Decoding for Quantum Error Correction**|Tianyi Bao et.al.|[2612.34430](http://arxiv.org/abs/2612.34430)|null|
+|**2026-12-21**|**No-go theorems for optimal quantum error correction with unknown noise**|Caisheng Cheng et.al.|[2612.34378](http://arxiv.org/abs/2612.34378)|null|
+|**2026-12-21**|**KinePart: Self-Discovered Kinematic Part States for 4D Controllable Video World Models**|Quanhui Tang et.al.|[2612.34143](http://arxiv.org/abs/2612.34143)|null|
 |**2026-12-20**|**Improved Quantum Stabilizer Codes From Bivariate Polynomials and Trace Maps**|Yang Li et.al.|[2612.33468](http://arxiv.org/abs/2612.33468)|null|
 |**2026-12-20**|**Generalized Bicycle Codes and Logical Gates on Spin-Qubit Railways**|Arun John Moncy et.al.|[2612.32961](http://arxiv.org/abs/2612.32961)|null|
 |**2026-12-19**|**Gauge-invariant codes and memory-aware decoding for a seven-dimensional SU(3) vertex-constraint model**|Daming Li et.al.|[2612.32151](http://arxiv.org/abs/2612.32151)|null|

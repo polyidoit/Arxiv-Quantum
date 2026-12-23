@@ -7,6 +7,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Testing the classicality of spin at particle colliders**|Ida Asljung et.al.|[2612.37750](http://arxiv.org/abs/2612.37750)|null|
 |**2026-12-20**|**Correlated true randomness and the EPR criterion of reality: Reply to Sienicki and Sienicki**|Roman Schnabel et.al.|[2612.33571](http://arxiv.org/abs/2612.33571)|null|
 |**2026-12-19**|**Device independent quantum key activation with nonlocality dilution**|Subhendu B. Ghosh et.al.|[2612.32305](http://arxiv.org/abs/2612.32305)|null|
 |**2026-12-19**|**A journey through the Bell--CHSH inequality in Quantum Field Theory**|M. S. Guimaraes et.al.|[2612.32097](http://arxiv.org/abs/2612.32097)|null|
@@ -3690,6 +3691,9 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-22**|**Single-shot universal computation with high-rate codes in the gigaquop regime**|Ian Gill et.al.|[2612.37575](http://arxiv.org/abs/2612.37575)|null|
+|**2026-12-22**|**Performing fault-tolerant logical measurements with little to no qubit overhead via dissection**|Keller Blackwell et.al.|[2612.37397](http://arxiv.org/abs/2612.37397)|null|
+|**2026-12-22**|**All-Microwave CZ Gate for Dual-Rail Cavity Qubits via a Rabi-Driven Transmon**|Natan Karaev et.al.|[2612.37395](http://arxiv.org/abs/2612.37395)|null|
 |**2026-12-22**|**Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations**|Pei-Hao Liou et.al.|[2612.36532](http://arxiv.org/abs/2612.36532)|null|
 |**2026-12-22**|**When Two Qubits Fail Together: Quantifying the Logical Cost of Correlation in Quantum Error Correction**|Giacomo Pantaleoni et.al.|[2612.36297](http://arxiv.org/abs/2612.36297)|null|
 |**2026-12-21**|**OrcheQ: A Multi-Agent Orchestrated System for Quantum Circuit Code Generation, Optimization, and Verification**|Sharmin Afrose et.al.|[2612.35827](http://arxiv.org/abs/2612.35827)|null|

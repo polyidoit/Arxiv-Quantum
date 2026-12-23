@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -1256,6 +1256,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**Synchronistic quantum correlations**|James Fullwood et.al.|[2612.35674](http://arxiv.org/abs/2612.35674)|null|
 |**2026-12-16**|**Simultaneous state splitting and decoding-window certification for constrained coding, with applications to DNA data storage**|Naghmeh Akhavan et.al.|[2612.29334](http://arxiv.org/abs/2612.29334)|null|
 |**2026-12-17**|**Structure-preserving schemes for Fokker-Planck equations with superlinear drift: relaxation to equilibrium and condensation**|Horacio Tettamanti et.al.|[2612.28915](http://arxiv.org/abs/2612.28915)|null|
 |**2026-12-15**|**Exact information-energy cost of CHSH nonlocality and KCBS contextuality**|G. Baris Bagci et.al.|[2612.25405](http://arxiv.org/abs/2612.25405)|null|
@@ -1634,6 +1635,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**Two Inequivalent Dimensions of Quantum Steering: Maximal Separation and Interior Structure**|Adam Rutkowski et.al.|[2612.35833](http://arxiv.org/abs/2612.35833)|null|
 |**2026-12-16**|**Spatial EPR steering in spontaneous parametric down-conversion beyond the double-Gaussian approximation**|Emil K. F. Donkersloot et.al.|[2612.27361](http://arxiv.org/abs/2612.27361)|null|
 |**2026-12-16**|**Satellite-based quantum steering with continuous variables**|Qianqian Liu et.al.|[2612.25793](http://arxiv.org/abs/2612.25793)|null|
 |**2026-12-14**|**Practical estimation of high-dimensionality in entanglement experiments**|Nicola D'Alessandro et.al.|[2612.22907](http://arxiv.org/abs/2612.22907)|null|
@@ -1881,7 +1883,7 @@ layout: default
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-21**|**Can Both Parties Get Richer? A Theory for the Trade of Quantum Resources**|Dhruv Baheti et.al.|[2612.35360](http://arxiv.org/abs/2612.35360)|null|
-|**2026-12-21**|**Replica theory of quantum resource-induced deep thermalization transitions**|Xiaozhou Feng et.al.|[2612.33871](http://arxiv.org/abs/2612.33871)|null|
+|**2026-12-22**|**Replica theory of quantum resource-induced deep thermalization transitions**|Xiaozhou Feng et.al.|[2612.33871](http://arxiv.org/abs/2612.33871)|null|
 |**2026-12-18**|**Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining**|Honglin Li et.al.|[2612.31108](http://arxiv.org/abs/2612.31108)|null|
 |**2026-12-17**|**TEA: Template Evolution-and-Allocation for Open-Vocabulary Domain Generalized Segmentation in Urban Scenes**|Shuo Jin et.al.|[2612.28023](http://arxiv.org/abs/2612.28023)|null|
 |**2026-12-16**|**A Matrix-Free Fixed-Stress Solver for Large-Scale Linear Biot Poromechanics**|Junxiang Wang et.al.|[2612.24192](http://arxiv.org/abs/2612.24192)|null|
@@ -2651,6 +2653,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Unitary Designs with Optimal Non-Clifford Resources and Depth**|Guoding Liu et.al.|[2612.37065](http://arxiv.org/abs/2612.37065)|null|
+|**2026-12-22**|**Quantum chaos and phase space mutual information in kicked top mode**|Qian Wang et.al.|[2612.36443](http://arxiv.org/abs/2612.36443)|null|
 |**2026-12-21**|**Brickwork circuits are approximate unitary 2-designs in logarithmic depth**|Slimane Thabet et.al.|[2612.34759](http://arxiv.org/abs/2612.34759)|null|
 |**2026-12-21**|**OTOC of Scalar Field Theory and Superfluid**|Wung-Hong Huang et.al.|[2612.34381](http://arxiv.org/abs/2612.34381)|null|
 |**2026-12-18**|**Spectral chaos in discrete classical systems**|Pavel Orlov et.al.|[2612.31305](http://arxiv.org/abs/2612.31305)|null|
@@ -3686,6 +3690,9 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-22**|**Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations**|Pei-Hao Liou et.al.|[2612.36532](http://arxiv.org/abs/2612.36532)|null|
+|**2026-12-22**|**When Two Qubits Fail Together: Quantifying the Logical Cost of Correlation in Quantum Error Correction**|Giacomo Pantaleoni et.al.|[2612.36297](http://arxiv.org/abs/2612.36297)|null|
+|**2026-12-21**|**OrcheQ: A Multi-Agent Orchestrated System for Quantum Circuit Code Generation, Optimization, and Verification**|Sharmin Afrose et.al.|[2612.35827](http://arxiv.org/abs/2612.35827)|null|
 |**2026-12-21**|**Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks**|Surabhi Luthra et.al.|[2612.35472](http://arxiv.org/abs/2612.35472)|null|
 |**2026-12-21**|**Envelope-BP for delayed erasure decoding in high-rate quantum LDPC codes**|Yuchen Guo et.al.|[2612.35183](http://arxiv.org/abs/2612.35183)|null|
 |**2026-12-21**|**Low-latency surface-code decoding on an FPGA with local sparse matching and neural network fallback**|Ziqi Li et.al.|[2612.35166](http://arxiv.org/abs/2612.35166)|null|

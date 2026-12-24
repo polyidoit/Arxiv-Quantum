@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.23
+## Updated on 2026.12.24
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -1636,6 +1636,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**Maximal steered coherence in the black hole quantum atmosphere**|Johann Gil et.al.|[2612.38877](http://arxiv.org/abs/2612.38877)|null|
 |**2026-12-21**|**Two Inequivalent Dimensions of Quantum Steering: Maximal Separation and Interior Structure**|Adam Rutkowski et.al.|[2612.35833](http://arxiv.org/abs/2612.35833)|null|
 |**2026-12-16**|**Spatial EPR steering in spontaneous parametric down-conversion beyond the double-Gaussian approximation**|Emil K. F. Donkersloot et.al.|[2612.27361](http://arxiv.org/abs/2612.27361)|null|
 |**2026-12-16**|**Satellite-based quantum steering with continuous variables**|Qianqian Liu et.al.|[2612.25793](http://arxiv.org/abs/2612.25793)|null|
@@ -1883,6 +1884,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval**|Yuanmin Tang et.al.|[2612.38192](http://arxiv.org/abs/2612.38192)|null|
 |**2026-12-21**|**Can Both Parties Get Richer? A Theory for the Trade of Quantum Resources**|Dhruv Baheti et.al.|[2612.35360](http://arxiv.org/abs/2612.35360)|null|
 |**2026-12-22**|**Replica theory of quantum resource-induced deep thermalization transitions**|Xiaozhou Feng et.al.|[2612.33871](http://arxiv.org/abs/2612.33871)|null|
 |**2026-12-18**|**Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining**|Honglin Li et.al.|[2612.31108](http://arxiv.org/abs/2612.31108)|null|
@@ -2654,6 +2656,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**Chaos Bounds for the Out-of-Time-Order Tensor from Eigenstate Thermalization**|Xiao-Kan Guo et.al.|[2612.38568](http://arxiv.org/abs/2612.38568)|null|
+|**2026-12-23**|**Adaptive thermal-state preparation with qubits and qumodes**|Gloria Tejedor-García et.al.|[2612.38153](http://arxiv.org/abs/2612.38153)|null|
 |**2026-12-22**|**Unitary Designs with Optimal Non-Clifford Resources and Depth**|Guoding Liu et.al.|[2612.37065](http://arxiv.org/abs/2612.37065)|null|
 |**2026-12-22**|**Quantum chaos and phase space mutual information in kicked top mode**|Qian Wang et.al.|[2612.36443](http://arxiv.org/abs/2612.36443)|null|
 |**2026-12-21**|**Brickwork circuits are approximate unitary 2-designs in logarithmic depth**|Slimane Thabet et.al.|[2612.34759](http://arxiv.org/abs/2612.34759)|null|
@@ -3691,6 +3695,10 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-23**|**Breaking the Logarithmic Barrier for Longest Directed Path**|Nicolaos Matsakis et.al.|[2612.39373](http://arxiv.org/abs/2612.39373)|null|
+|**2026-12-23**|**Stacked-plane neutral-atom architecture for efficient fault-tolerant execution: Instruction-set-level capabilities of a megaquop instance**|Antoine Cornillot et.al.|[2612.38797](http://arxiv.org/abs/2612.38797)|null|
+|**2026-12-23**|**Statistical Mechanics of Quantum Weight Enumerator Polynomials: Spin Mapping I**|Pierce Wickenden et.al.|[2612.38422](http://arxiv.org/abs/2612.38422)|null|
+|**2026-12-23**|**Quantum Error Correction in Quiver Gauge Theories**|Mark Raugas et.al.|[2612.38381](http://arxiv.org/abs/2612.38381)|null|
 |**2026-12-22**|**Single-shot universal computation with high-rate codes in the gigaquop regime**|Ian Gill et.al.|[2612.37575](http://arxiv.org/abs/2612.37575)|null|
 |**2026-12-22**|**Performing fault-tolerant logical measurements with little to no qubit overhead via dissection**|Keller Blackwell et.al.|[2612.37397](http://arxiv.org/abs/2612.37397)|null|
 |**2026-12-22**|**All-Microwave CZ Gate for Dual-Rail Cavity Qubits via a Rabi-Driven Transmon**|Natan Karaev et.al.|[2612.37395](http://arxiv.org/abs/2612.37395)|null|

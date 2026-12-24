@@ -16,6 +16,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**Bell's Inequalities: From Curiosity to Security**|Artur Ekert et.al.|[2612.38534](http://arxiv.org/abs/2612.38534)|null|
 |**2026-12-22**|**Testing the classicality of spin at particle colliders**|Ida Asljung et.al.|[2612.37750](http://arxiv.org/abs/2612.37750)|null|
 |**2026-12-20**|**Correlated true randomness and the EPR criterion of reality: Reply to Sienicki and Sienicki**|Roman Schnabel et.al.|[2612.33571](http://arxiv.org/abs/2612.33571)|null|
 |**2026-12-19**|**Device independent quantum key activation with nonlocality dilution**|Subhendu B. Ghosh et.al.|[2612.32305](http://arxiv.org/abs/2612.32305)|null|

@@ -7,6 +7,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Exact Locality Bound for Two-Qubit Werner States**|Yujie Zhang et.al.|[2612.41286](http://arxiv.org/abs/2612.41286)|null|
 |**2026-12-24**|**The maximum of the $I_{3322}$ Bell inequality up to local dimension four is $1/4$**|Maurizio Falconi et.al.|[2612.40716](http://arxiv.org/abs/2612.40716)|null|
 |**2026-12-24**|**A systematic framework for constructing explicit Bell inequalities in general quantum networks**|Yanning Jia et.al.|[2612.40384](http://arxiv.org/abs/2612.40384)|null|
 |**2026-12-23**|**Bell's Inequalities: From Curiosity to Security**|Artur Ekert et.al.|[2612.38534](http://arxiv.org/abs/2612.38534)|null|
@@ -1888,6 +1889,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**History-Guided Cross-Sensor Attention for Fault-Tolerant Robot State Estimation**|Tianqi Jiang et.al.|[2612.40398](http://arxiv.org/abs/2612.40398)|null|
+|**2026-12-24**|**Non-Equilibrium Generative Mechanics of Earthquake Networks**|Mrinal S. Dursun et.al.|[2612.40323](http://arxiv.org/abs/2612.40323)|null|
 |**2026-12-23**|**SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval**|Yuanmin Tang et.al.|[2612.38192](http://arxiv.org/abs/2612.38192)|null|
 |**2026-12-21**|**Can Both Parties Get Richer? A Theory for the Trade of Quantum Resources**|Dhruv Baheti et.al.|[2612.35360](http://arxiv.org/abs/2612.35360)|null|
 |**2026-12-22**|**Replica theory of quantum resource-induced deep thermalization transitions**|Xiaozhou Feng et.al.|[2612.33871](http://arxiv.org/abs/2612.33871)|null|
@@ -3700,6 +3703,7 @@ layout: default
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
 |**2026-12-24**|**TimeLeap: Towards Real-Time Decoding of Atom Loss Using Revocable Belief Propagation**|Ming Wang et.al.|[2612.41187](http://arxiv.org/abs/2612.41187)|null|
+|**2026-12-24**|**Gate range controls code distance in diagonal AME stitching**|Yinzi Xiao et.al.|[2612.40885](http://arxiv.org/abs/2612.40885)|null|
 |**2026-12-24**|**Real-Time Dynamic Decoding for Fast Transversal Architectures**|Marco Venere et.al.|[2612.40740](http://arxiv.org/abs/2612.40740)|null|
 |**2026-12-24**|**Logical performance of erasure-aware quantum memories with a native three-qubit Rydberg gate**|Jia Zheng et.al.|[2612.40682](http://arxiv.org/abs/2612.40682)|null|
 |**2026-12-24**|**Belief-Matching with Pauli Envelopes for Atom-Loss Decoding on Surface Codes**|Pengyu Liu et.al.|[2612.40386](http://arxiv.org/abs/2612.40386)|null|

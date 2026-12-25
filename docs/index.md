@@ -2,11 +2,13 @@
 layout: default
 ---
 
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**The maximum of the $I_{3322}$ Bell inequality up to local dimension four is $1/4$**|Maurizio Falconi et.al.|[2612.40716](http://arxiv.org/abs/2612.40716)|null|
+|**2026-12-24**|**A systematic framework for constructing explicit Bell inequalities in general quantum networks**|Yanning Jia et.al.|[2612.40384](http://arxiv.org/abs/2612.40384)|null|
 |**2026-12-23**|**Bell's Inequalities: From Curiosity to Security**|Artur Ekert et.al.|[2612.38534](http://arxiv.org/abs/2612.38534)|null|
 |**2026-12-22**|**Testing the classicality of spin at particle colliders**|Ida Asljung et.al.|[2612.37750](http://arxiv.org/abs/2612.37750)|null|
 |**2026-12-20**|**Correlated true randomness and the EPR criterion of reality: Reply to Sienicki and Sienicki**|Roman Schnabel et.al.|[2612.33571](http://arxiv.org/abs/2612.33571)|null|
@@ -1258,8 +1260,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**And spacetime emerges as already being**|O. C. Stoica et.al.|[2612.41271](http://arxiv.org/abs/2612.41271)|null|
 |**2026-12-21**|**Synchronistic quantum correlations**|James Fullwood et.al.|[2612.35674](http://arxiv.org/abs/2612.35674)|null|
-|**2026-12-16**|**Simultaneous state splitting and decoding-window certification for constrained coding, with applications to DNA data storage**|Naghmeh Akhavan et.al.|[2612.29334](http://arxiv.org/abs/2612.29334)|null|
+|**2026-12-23**|**Simultaneous state splitting and decoding-window certification for constrained coding, with applications to DNA data storage**|Naghmeh Akhavan et.al.|[2612.29334](http://arxiv.org/abs/2612.29334)|null|
 |**2026-12-17**|**Structure-preserving schemes for Fokker-Planck equations with superlinear drift: relaxation to equilibrium and condensation**|Horacio Tettamanti et.al.|[2612.28915](http://arxiv.org/abs/2612.28915)|null|
 |**2026-12-15**|**Exact information-energy cost of CHSH nonlocality and KCBS contextuality**|G. Baris Bagci et.al.|[2612.25405](http://arxiv.org/abs/2612.25405)|null|
 |**2026-12-14**|**Understanding Pareto Compliant Quality Indicators via Axiomatic Analysis**|Maximilian T. Wittmann et.al.|[2612.23361](http://arxiv.org/abs/2612.23361)|null|
@@ -3696,6 +3699,14 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-24**|**TimeLeap: Towards Real-Time Decoding of Atom Loss Using Revocable Belief Propagation**|Ming Wang et.al.|[2612.41187](http://arxiv.org/abs/2612.41187)|null|
+|**2026-12-24**|**Real-Time Dynamic Decoding for Fast Transversal Architectures**|Marco Venere et.al.|[2612.40740](http://arxiv.org/abs/2612.40740)|null|
+|**2026-12-24**|**Logical performance of erasure-aware quantum memories with a native three-qubit Rydberg gate**|Jia Zheng et.al.|[2612.40682](http://arxiv.org/abs/2612.40682)|null|
+|**2026-12-24**|**Belief-Matching with Pauli Envelopes for Atom-Loss Decoding on Surface Codes**|Pengyu Liu et.al.|[2612.40386](http://arxiv.org/abs/2612.40386)|null|
+|**2026-12-24**|**Tile Codes on Semi-Hyperbolic Tiles: High-Rate Quantum Codes on Fine-Grained Hyperbolic Lattices**|Keming He et.al.|[2612.40289](http://arxiv.org/abs/2612.40289)|null|
+|**2026-12-24**|**CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures**|Zefan Du et.al.|[2612.40270](http://arxiv.org/abs/2612.40270)|null|
+|**2026-12-23**|**Classical comparison theorem for Davies Lindbladians of qLDPC codes**|Adam Artymowicz et.al.|[2612.40063](http://arxiv.org/abs/2612.40063)|null|
+|**2026-12-23**|**A Proposed Surface-Code Search for Spin-Sector Collapse Noise on an Ion-Trap Quantum Computer**|Alexander Buts et.al.|[2612.39954](http://arxiv.org/abs/2612.39954)|null|
 |**2026-12-23**|**Breaking the Logarithmic Barrier for Longest Directed Path**|Nicolaos Matsakis et.al.|[2612.39373](http://arxiv.org/abs/2612.39373)|null|
 |**2026-12-23**|**Stacked-plane neutral-atom architecture for efficient fault-tolerant execution: Instruction-set-level capabilities of a megaquop instance**|Antoine Cornillot et.al.|[2612.38797](http://arxiv.org/abs/2612.38797)|null|
 |**2026-12-23**|**Statistical Mechanics of Quantum Weight Enumerator Polynomials: Spin Mapping I**|Pierce Wickenden et.al.|[2612.38422](http://arxiv.org/abs/2612.38422)|null|

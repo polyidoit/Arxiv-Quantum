@@ -7,11 +7,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Quantum Potential Outcomes: Identification and Inference**|Guoyu Zhang et.al.|[2612.44935](http://arxiv.org/abs/2612.44935)|null|
+|**2026-12-28**|**The Emergence of Quantum Error Correction from First-Order Protection of Bell Nonlocality**|Hing Man Mavis Tsui et.al.|[2612.44210](http://arxiv.org/abs/2612.44210)|null|
 |**2026-12-25**|**Experimentally Detecting Noisy Entanglement without Full State Tomography**|Yan-Han Yang et.al.|[2612.42229](http://arxiv.org/abs/2612.42229)|null|
 |**2026-12-25**|**Bell-inequality detection gaps and optimal weak measurements in multipartite nonlocality sharing**|Wen-Long Qiao et.al.|[2612.41891](http://arxiv.org/abs/2612.41891)|null|
 |**2026-12-24**|**Quantum Geometry of a Cloak**|Mohamed Hatifi et.al.|[2612.41503](http://arxiv.org/abs/2612.41503)|null|
 |**2026-12-24**|**Exact Locality Bound for Two-Qubit Werner States**|Yujie Zhang et.al.|[2612.41286](http://arxiv.org/abs/2612.41286)|null|
-|**2026-12-24**|**The maximum of the $I_{3322}$ Bell inequality up to local dimension four is $1/4$**|Maurizio Falconi et.al.|[2612.40716](http://arxiv.org/abs/2612.40716)|null|
+|**2026-12-28**|**The maximum of the $I_{3322}$ Bell inequality up to local dimension six is $1/4$**|Maurizio Falconi et.al.|[2612.40716](http://arxiv.org/abs/2612.40716)|null|
 |**2026-12-24**|**A systematic framework for constructing explicit Bell inequalities in general quantum networks**|Yanning Jia et.al.|[2612.40384](http://arxiv.org/abs/2612.40384)|null|
 |**2026-12-23**|**Bell's Inequalities: From Curiosity to Security**|Artur Ekert et.al.|[2612.38534](http://arxiv.org/abs/2612.38534)|null|
 |**2026-12-22**|**Testing the classicality of spin at particle colliders**|Ida Asljung et.al.|[2612.37750](http://arxiv.org/abs/2612.37750)|null|
@@ -1265,6 +1267,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Quantum Fisher information in rotating fractional-statistics systems**|A. Rovenchak et.al.|[2612.44602](http://arxiv.org/abs/2612.44602)|null|
 |**2026-12-24**|**And spacetime emerges as already being**|O. C. Stoica et.al.|[2612.41271](http://arxiv.org/abs/2612.41271)|null|
 |**2026-12-21**|**Synchronistic quantum correlations**|James Fullwood et.al.|[2612.35674](http://arxiv.org/abs/2612.35674)|null|
 |**2026-12-23**|**Simultaneous state splitting and decoding-window certification for constrained coding, with applications to DNA data storage**|Naghmeh Akhavan et.al.|[2612.29334](http://arxiv.org/abs/2612.29334)|null|
@@ -1645,6 +1648,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-27**|**Steering ellipsoids of two-qubit marginals of pure three-qubit W and ${\rm{W}}\overline{\rm W}$ states**|B. P. Govindaraja et.al.|[2612.43887](http://arxiv.org/abs/2612.43887)|null|
 |**2026-12-23**|**Maximal steered coherence in the black hole quantum atmosphere**|Johann Gil et.al.|[2612.38877](http://arxiv.org/abs/2612.38877)|null|
 |**2026-12-21**|**Two Inequivalent Dimensions of Quantum Steering: Maximal Separation and Interior Structure**|Adam Rutkowski et.al.|[2612.35833](http://arxiv.org/abs/2612.35833)|null|
 |**2026-12-16**|**Spatial EPR steering in spontaneous parametric down-conversion beyond the double-Gaussian approximation**|Emil K. F. Donkersloot et.al.|[2612.27361](http://arxiv.org/abs/2612.27361)|null|
@@ -1893,6 +1897,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Commutants and a Canonical Organization of Quantum Resources**|Teodor Parella-Dilmé et.al.|[2612.45038](http://arxiv.org/abs/2612.45038)|null|
+|**2026-12-28**|**Asymptotic distillation of channels and measurements with quantum coherence**|Hiroaki Shimeno et.al.|[2612.44550](http://arxiv.org/abs/2612.44550)|null|
+|**2026-12-28**|**Hybrid Chords and Type-III Algebras**|Xuchen Cao et.al.|[2612.44416](http://arxiv.org/abs/2612.44416)|null|
 |**2026-12-26**|**SAGE-I: Salience-Aware, Geometry-Free Compression of Multi-Vector Document Indexes**|Souhil Ouchene et.al.|[2612.42790](http://arxiv.org/abs/2612.42790)|null|
 |**2026-12-25**|**A Resource Theory Induced by the Reduction Constraint for Bipartite States**|Xian Shi et.al.|[2612.42255](http://arxiv.org/abs/2612.42255)|null|
 |**2026-12-24**|**History-Guided Cross-Sensor Attention for Fault-Tolerant Robot State Estimation**|Tianqi Jiang et.al.|[2612.40398](http://arxiv.org/abs/2612.40398)|null|
@@ -3709,6 +3716,11 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-28**|**Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems**|Caisheng Cheng et.al.|[2612.44978](http://arxiv.org/abs/2612.44978)|null|
+|**2026-12-28**|**Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026**|Konstantinos Karagiannis et.al.|[2612.44965](http://arxiv.org/abs/2612.44965)|null|
+|**2026-12-28**|**A parity-protected integer-fluxonium surface-code architecture with dynamically parked transmon couplers**|Chih-Hsun Chien et.al.|[2612.44488](http://arxiv.org/abs/2612.44488)|null|
+|**2026-12-28**|**The Emergence of Quantum Error Correction from First-Order Protection of Bell Nonlocality**|Hing Man Mavis Tsui et.al.|[2612.44210](http://arxiv.org/abs/2612.44210)|null|
+|**2026-12-27**|**What Entanglement Costs Is What It Can Save**|Anubhav Chaturvedi et.al.|[2612.43855](http://arxiv.org/abs/2612.43855)|null|
 |**2026-12-25**|**Depth-Adaptive Parallel BP (DAP-BP): Quorum-Gated Quantum LDPC Decoding**|Minghai Qin et.al.|[2612.42362](http://arxiv.org/abs/2612.42362)|null|
 |**2026-12-25**|**Resource-Efficient Distributed Quantum Computing with Adaptive Encoding, Re-mapping, and Risk-Aware Allocation**|Beig Rajibul Hasan et.al.|[2612.42282](http://arxiv.org/abs/2612.42282)|null|
 |**2026-12-25**|**Inter-Module Surface-Code Communication at Full Distance with $\boldsymbol{d}$ Noisy Links and $\boldsymbol{d/2}$ Rounds**|Yuga Hirai et.al.|[2612.42235](http://arxiv.org/abs/2612.42235)|null|

@@ -3739,6 +3739,8 @@
 |---|---|---|---|---|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-29**|**New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes**|Meng Cao et.al.|[2612.47182](http://arxiv.org/abs/2612.47182)|null|
+|**2026-12-29**|**Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost**|Hussain Ali Razvi et.al.|[2612.47138](http://arxiv.org/abs/2612.47138)|null|
 |**2026-12-29**|**No free lunch: what Willow's error-correction data teach about scaling**|Amit Hagar et.al.|[2612.46505](http://arxiv.org/abs/2612.46505)|null|
 |**2026-12-29**|**QShell: An FPGA Shell for Quantum Error Correction**|Theofilos Augoustis et.al.|[2612.46409](http://arxiv.org/abs/2612.46409)|null|
 |**2026-12-29**|**Fundamental limits on locality-preserving logical gates of quantum codes**|Koki Ehara et.al.|[2612.46273](http://arxiv.org/abs/2612.46273)|null|

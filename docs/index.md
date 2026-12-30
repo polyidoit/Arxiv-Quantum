@@ -2,18 +2,20 @@
 layout: default
 ---
 
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Quantum Networks in Time**|Sudip Chakrabarty et.al.|[2612.46996](http://arxiv.org/abs/2612.46996)|null|
+|**2026-12-29**|**Bell inequality violation with locality in nonperturbative Everett quantum field theory**|Mark A. Rubin et.al.|[2612.45892](http://arxiv.org/abs/2612.45892)|null|
 |**2026-12-28**|**Quantum Potential Outcomes: Identification and Inference**|Guoyu Zhang et.al.|[2612.44935](http://arxiv.org/abs/2612.44935)|null|
 |**2026-12-28**|**The Emergence of Quantum Error Correction from First-Order Protection of Bell Nonlocality**|Hing Man Mavis Tsui et.al.|[2612.44210](http://arxiv.org/abs/2612.44210)|null|
 |**2026-12-25**|**Experimentally Detecting Noisy Entanglement without Full State Tomography**|Yan-Han Yang et.al.|[2612.42229](http://arxiv.org/abs/2612.42229)|null|
 |**2026-12-25**|**Bell-inequality detection gaps and optimal weak measurements in multipartite nonlocality sharing**|Wen-Long Qiao et.al.|[2612.41891](http://arxiv.org/abs/2612.41891)|null|
 |**2026-12-24**|**Quantum Geometry of a Cloak**|Mohamed Hatifi et.al.|[2612.41503](http://arxiv.org/abs/2612.41503)|null|
 |**2026-12-24**|**Exact Locality Bound for Two-Qubit Werner States**|Yujie Zhang et.al.|[2612.41286](http://arxiv.org/abs/2612.41286)|null|
-|**2026-12-28**|**The maximum of the $I_{3322}$ Bell inequality up to local dimension six is $1/4$**|Maurizio Falconi et.al.|[2612.40716](http://arxiv.org/abs/2612.40716)|null|
+|**2026-12-29**|**The maximum of the $I_{3322}$ Bell inequality up to local dimension eleven is $1/4$**|Maurizio Falconi et.al.|[2612.40716](http://arxiv.org/abs/2612.40716)|null|
 |**2026-12-24**|**A systematic framework for constructing explicit Bell inequalities in general quantum networks**|Yanning Jia et.al.|[2612.40384](http://arxiv.org/abs/2612.40384)|null|
 |**2026-12-23**|**Bell's Inequalities: From Curiosity to Security**|Artur Ekert et.al.|[2612.38534](http://arxiv.org/abs/2612.38534)|null|
 |**2026-12-22**|**Testing the classicality of spin at particle colliders**|Ida Asljung et.al.|[2612.37750](http://arxiv.org/abs/2612.37750)|null|
@@ -3716,6 +3718,14 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-29**|**No free lunch: what Willow's error-correction data teach about scaling**|Amit Hagar et.al.|[2612.46505](http://arxiv.org/abs/2612.46505)|null|
+|**2026-12-29**|**QShell: An FPGA Shell for Quantum Error Correction**|Theofilos Augoustis et.al.|[2612.46409](http://arxiv.org/abs/2612.46409)|null|
+|**2026-12-29**|**Fundamental limits on locality-preserving logical gates of quantum codes**|Koki Ehara et.al.|[2612.46273](http://arxiv.org/abs/2612.46273)|null|
+|**2026-12-29**|**Distcert: certified bounds on the distance of quantum CSS codes**|Dongheng Qian et.al.|[2612.45820](http://arxiv.org/abs/2612.45820)|null|
+|**2026-12-28**|**Adapting Quantum Codes to New Errors**|Ning Bao et.al.|[2612.45463](http://arxiv.org/abs/2612.45463)|null|
+|**2026-12-28**|**QEDO: software for certified audits of decoder optimality**|David Dentelski et.al.|[2612.45429](http://arxiv.org/abs/2612.45429)|null|
+|**2026-12-28**|**Leveraging Flexible Auxiliary Qubit Placement for Lattice Surgery Compilation on Color Codes**|Hsuan-Chu Chen et.al.|[2612.45424](http://arxiv.org/abs/2612.45424)|null|
+|**2026-12-28**|**Percolation and the Communication Cost of Recovering a Monitored Surface-Code Qubit**|Ming-Rui Li et.al.|[2612.45418](http://arxiv.org/abs/2612.45418)|null|
 |**2026-12-28**|**Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems**|Caisheng Cheng et.al.|[2612.44978](http://arxiv.org/abs/2612.44978)|null|
 |**2026-12-28**|**Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026**|Konstantinos Karagiannis et.al.|[2612.44965](http://arxiv.org/abs/2612.44965)|null|
 |**2026-12-28**|**A parity-protected integer-fluxonium surface-code architecture with dynamically parked transmon couplers**|Chih-Hsun Chien et.al.|[2612.44488](http://arxiv.org/abs/2612.44488)|null|

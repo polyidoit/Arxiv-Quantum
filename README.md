@@ -1,4 +1,4 @@
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -16,13 +16,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**Quantum Networks in Time**|Sudip Chakrabarty et.al.|[2612.46996](http://arxiv.org/abs/2612.46996)|null|
+|**2026-12-29**|**Bell inequality violation with locality in nonperturbative Everett quantum field theory**|Mark A. Rubin et.al.|[2612.45892](http://arxiv.org/abs/2612.45892)|null|
 |**2026-12-28**|**Quantum Potential Outcomes: Identification and Inference**|Guoyu Zhang et.al.|[2612.44935](http://arxiv.org/abs/2612.44935)|null|
 |**2026-12-28**|**The Emergence of Quantum Error Correction from First-Order Protection of Bell Nonlocality**|Hing Man Mavis Tsui et.al.|[2612.44210](http://arxiv.org/abs/2612.44210)|null|
 |**2026-12-25**|**Experimentally Detecting Noisy Entanglement without Full State Tomography**|Yan-Han Yang et.al.|[2612.42229](http://arxiv.org/abs/2612.42229)|null|
 |**2026-12-25**|**Bell-inequality detection gaps and optimal weak measurements in multipartite nonlocality sharing**|Wen-Long Qiao et.al.|[2612.41891](http://arxiv.org/abs/2612.41891)|null|
 |**2026-12-24**|**Quantum Geometry of a Cloak**|Mohamed Hatifi et.al.|[2612.41503](http://arxiv.org/abs/2612.41503)|null|
 |**2026-12-24**|**Exact Locality Bound for Two-Qubit Werner States**|Yujie Zhang et.al.|[2612.41286](http://arxiv.org/abs/2612.41286)|null|
-|**2026-12-28**|**The maximum of the $I_{3322}$ Bell inequality up to local dimension six is $1/4$**|Maurizio Falconi et.al.|[2612.40716](http://arxiv.org/abs/2612.40716)|null|
+|**2026-12-29**|**The maximum of the $I_{3322}$ Bell inequality up to local dimension eleven is $1/4$**|Maurizio Falconi et.al.|[2612.40716](http://arxiv.org/abs/2612.40716)|null|
 |**2026-12-24**|**A systematic framework for constructing explicit Bell inequalities in general quantum networks**|Yanning Jia et.al.|[2612.40384](http://arxiv.org/abs/2612.40384)|null|
 |**2026-12-23**|**Bell's Inequalities: From Curiosity to Security**|Artur Ekert et.al.|[2612.38534](http://arxiv.org/abs/2612.38534)|null|
 |**2026-12-22**|**Testing the classicality of spin at particle colliders**|Ida Asljung et.al.|[2612.37750](http://arxiv.org/abs/2612.37750)|null|
@@ -894,7 +896,7 @@
 |**2016-04-06**|**Genuinely multipartite entangled quantum states with fully local hidden variable models and hidden multipartite nonlocality**|Joseph Bowles et.al.|[1511.08401](http://arxiv.org/abs/1511.08401)|null|
 |**2015-01-13**|**Bell Inequality and Many-Worlds Interpretation**|Lev Vaidman et.al.|[1501.02691](http://arxiv.org/abs/1501.02691)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
 ## Quantum causal model
 
@@ -1274,7 +1276,7 @@
 |**2020-03-04**|**Thermodynamics of Quantum Causal Models: An Inclusive, Hamiltonian Approach**|Philipp Strasberg et.al.|[1911.01730](http://arxiv.org/abs/1911.01730)|null|
 |**2019-11-25**|**Quantum Causal Influence**|Jordan Cotler et.al.|[1811.05485](http://arxiv.org/abs/1811.05485)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
 ## Quantum contextuality
 
@@ -1657,7 +1659,7 @@
 |**2016-02-17**|**Some Examples of Contextuality in Physics: Implications to Quantum Cognition**|J. Acacio de Barros et.al.|[1512.00033](http://arxiv.org/abs/1512.00033)|null|
 |**2014-09-30**|**An order-theoretic quantification of contextuality**|Ian T. Durham et.al.|[1409.6643](http://arxiv.org/abs/1409.6643)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
 ## Quantum steering
 
@@ -1908,7 +1910,7 @@
 |**2014-02-18**|**Genuine multipartite Einstein-Podolsky-Rosen steering**|Q. Y. He et.al.|[1212.2270](http://arxiv.org/abs/1212.2270)|null|
 |**2011-01-26**|**Experimental EPR-Steering of Bell-local States**|D. J. Saunders et.al.|[0909.0805](http://arxiv.org/abs/0909.0805)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
 ## Resource theory
 
@@ -2689,7 +2691,7 @@
 |**2019-05-01**|**Resource theory of quantum thermodynamics: Thermal operations and Second Laws**|Nelly Ng et.al.|[1805.09564](http://arxiv.org/abs/1805.09564)|null|
 |**2016-12-28**|**Relative submajorization and its use in quantum resource theories**|Joseph M. Renes et.al.|[1510.03695](http://arxiv.org/abs/1510.03695)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
 ## Quantum chaos and information scrambling
 
@@ -3729,7 +3731,7 @@
 |**2024-01-25**|**Scrambling Dynamics and Out-of-Time Ordered Correlators in Quantum Many-Body Systems: a Tutorial**|Shenglong Xu et.al.|[2202.07060](http://arxiv.org/abs/2202.07060)|null|
 |**2022-10-04**|**Entanglement dynamics in hybrid quantum circuits**|Andrew C. Potter et.al.|[2111.08018](http://arxiv.org/abs/2111.08018)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
 ## Quantum error-correction code
 
@@ -3737,6 +3739,14 @@
 |---|---|---|---|---|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-29**|**No free lunch: what Willow's error-correction data teach about scaling**|Amit Hagar et.al.|[2612.46505](http://arxiv.org/abs/2612.46505)|null|
+|**2026-12-29**|**QShell: An FPGA Shell for Quantum Error Correction**|Theofilos Augoustis et.al.|[2612.46409](http://arxiv.org/abs/2612.46409)|null|
+|**2026-12-29**|**Fundamental limits on locality-preserving logical gates of quantum codes**|Koki Ehara et.al.|[2612.46273](http://arxiv.org/abs/2612.46273)|null|
+|**2026-12-29**|**Distcert: certified bounds on the distance of quantum CSS codes**|Dongheng Qian et.al.|[2612.45820](http://arxiv.org/abs/2612.45820)|null|
+|**2026-12-28**|**Adapting Quantum Codes to New Errors**|Ning Bao et.al.|[2612.45463](http://arxiv.org/abs/2612.45463)|null|
+|**2026-12-28**|**QEDO: software for certified audits of decoder optimality**|David Dentelski et.al.|[2612.45429](http://arxiv.org/abs/2612.45429)|null|
+|**2026-12-28**|**Leveraging Flexible Auxiliary Qubit Placement for Lattice Surgery Compilation on Color Codes**|Hsuan-Chu Chen et.al.|[2612.45424](http://arxiv.org/abs/2612.45424)|null|
+|**2026-12-28**|**Percolation and the Communication Cost of Recovering a Monitored Surface-Code Qubit**|Ming-Rui Li et.al.|[2612.45418](http://arxiv.org/abs/2612.45418)|null|
 |**2026-12-28**|**Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems**|Caisheng Cheng et.al.|[2612.44978](http://arxiv.org/abs/2612.44978)|null|
 |**2026-12-28**|**Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026**|Konstantinos Karagiannis et.al.|[2612.44965](http://arxiv.org/abs/2612.44965)|null|
 |**2026-12-28**|**A parity-protected integer-fluxonium surface-code architecture with dynamically parked transmon couplers**|Chih-Hsun Chien et.al.|[2612.44488](http://arxiv.org/abs/2612.44488)|null|
@@ -6692,5 +6702,5 @@
 |**2020-04-02**|**Parallelized quantum error correction with fracton topological codes**|Benjamin J. Brown et.al.|[1901.08061](http://arxiv.org/abs/1901.08061)|null|
 |**2023-08-21**|**Graphical Structures for Design and Verification of Quantum Error Correction**|Nicholas Chancellor et.al.|[1611.08012](http://arxiv.org/abs/1611.08012)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 

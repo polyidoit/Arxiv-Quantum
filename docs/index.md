@@ -2,11 +2,13 @@
 layout: default
 ---
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 ## Bell nonlocality
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Certifying full network nonlocality in two-forked tree-shaped networks with arbitrarily many parties and inputs**|Sneha Munshi et.al.|[2612.47967](http://arxiv.org/abs/2612.47967)|null|
+|**2026-12-30**|**Concurrence and nonlocality relation for different Bell inequalities**|Robert Okuła et.al.|[2612.47564](http://arxiv.org/abs/2612.47564)|null|
 |**2026-12-29**|**Quantum Networks in Time**|Sudip Chakrabarty et.al.|[2612.46996](http://arxiv.org/abs/2612.46996)|null|
 |**2026-12-29**|**Bell inequality violation with locality in nonperturbative Everett quantum field theory**|Mark A. Rubin et.al.|[2612.45892](http://arxiv.org/abs/2612.45892)|null|
 |**2026-12-28**|**Quantum Potential Outcomes: Identification and Inference**|Guoyu Zhang et.al.|[2612.44935](http://arxiv.org/abs/2612.44935)|null|
@@ -1650,6 +1652,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Local Filtering Makes Quantum Steering One-Way for Any Given Number of Pairs**|Qiu-Cheng Song et.al.|[2612.48849](http://arxiv.org/abs/2612.48849)|null|
+|**2026-12-30**|**Direction of One-Way Quantum Steering**|Qiu-Cheng Song et.al.|[2612.48390](http://arxiv.org/abs/2612.48390)|null|
 |**2026-12-27**|**Steering ellipsoids of two-qubit marginals of pure three-qubit W and ${\rm{W}}\overline{\rm W}$ states**|B. P. Govindaraja et.al.|[2612.43887](http://arxiv.org/abs/2612.43887)|null|
 |**2026-12-23**|**Maximal steered coherence in the black hole quantum atmosphere**|Johann Gil et.al.|[2612.38877](http://arxiv.org/abs/2612.38877)|null|
 |**2026-12-21**|**Two Inequivalent Dimensions of Quantum Steering: Maximal Separation and Interior Structure**|Adam Rutkowski et.al.|[2612.35833](http://arxiv.org/abs/2612.35833)|null|
@@ -3718,8 +3722,10 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-30**|**Trading magic for measurements in quantum error correction**|Zhenhuan Liu et.al.|[2612.48678](http://arxiv.org/abs/2612.48678)|null|
+|**2026-12-29**|**Classical and Quantum Error Correction for Image Transmission Over Quantum Channels: A Comparison at Equal Qubit Cost**|Firdous Kausar et.al.|[2612.47383](http://arxiv.org/abs/2612.47383)|null|
 |**2026-12-29**|**New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes**|Meng Cao et.al.|[2612.47182](http://arxiv.org/abs/2612.47182)|null|
-|**2026-12-29**|**Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost**|Hussain Ali Razvi et.al.|[2612.47138](http://arxiv.org/abs/2612.47138)|null|
+|**2026-12-30**|**Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost**|Hussain Ali Razvi et.al.|[2612.47138](http://arxiv.org/abs/2612.47138)|null|
 |**2026-12-29**|**No free lunch: what Willow's error-correction data teach about scaling**|Amit Hagar et.al.|[2612.46505](http://arxiv.org/abs/2612.46505)|null|
 |**2026-12-29**|**QShell: An FPGA Shell for Quantum Error Correction**|Theofilos Augoustis et.al.|[2612.46409](http://arxiv.org/abs/2612.46409)|null|
 |**2026-12-29**|**Fundamental limits on locality-preserving logical gates of quantum codes**|Koki Ehara et.al.|[2612.46273](http://arxiv.org/abs/2612.46273)|null|

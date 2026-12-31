@@ -904,6 +904,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Spacetime states, temporal entanglement and the Unruh effect**|L. Manzo et.al.|[2612.49144](http://arxiv.org/abs/2612.49144)|null|
 |**2026-12-25**|**Local Resolution of Cyclic Causality Across Classical Processes and Quantum Causal Models**|Peidong Wang et.al.|[2612.41904](http://arxiv.org/abs/2612.41904)|null|
 |**2026-12-21**|**Fractional scaling and time crystal solution in quantum comb model**|Alexander Iomin et.al.|[2612.35108](http://arxiv.org/abs/2612.35108)|null|
 |**2026-12-18**|**Three-Time Predictability and Quantum Random Number Generators**|Francesco Carli et.al.|[2612.31219](http://arxiv.org/abs/2612.31219)|null|

@@ -7,6 +7,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Violation of classical inequalities in space (and time)**|Daniel E. Salazar et.al.|[2612.51099](http://arxiv.org/abs/2612.51099)|null|
 |**2026-12-31**|**Quantum soundness of low-degree testing**|Zhengfeng Ji et.al.|[2612.50159](http://arxiv.org/abs/2612.50159)|null|
 |**2026-12-31**|**Exponential decay of the entangled bias of three-player XOR games**|Yafei Zhao et.al.|[2612.50019](http://arxiv.org/abs/2612.50019)|null|
 |**2026-12-30**|**Self-Testing Dicke States from Two-Body Correlations**|Yunguang Han et.al.|[2612.49339](http://arxiv.org/abs/2612.49339)|null|
@@ -1656,6 +1657,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Activation of Network Steering for Two Qubits**|Samihr Hermes et.al.|[2612.51165](http://arxiv.org/abs/2612.51165)|null|
 |**2026-12-30**|**Local Filtering Makes Quantum Steering One-Way for Any Given Number of Pairs**|Qiu-Cheng Song et.al.|[2612.48849](http://arxiv.org/abs/2612.48849)|null|
 |**2026-12-30**|**Direction of One-Way Quantum Steering**|Qiu-Cheng Song et.al.|[2612.48390](http://arxiv.org/abs/2612.48390)|null|
 |**2026-12-27**|**Steering ellipsoids of two-qubit marginals of pure three-qubit W and ${\rm{W}}\overline{\rm W}$ states**|B. P. Govindaraja et.al.|[2612.43887](http://arxiv.org/abs/2612.43887)|null|
@@ -3729,6 +3731,7 @@ layout: default
 |:---------|:-----------------------|:---------|:------|:------|
 |**2006-12-13**|**Probabilities of failure for quantum error correction**|A. J. Scott et.al.|[quant-ph/0406063](http://arxiv.org/abs/quant-ph/0406063)|null|
 |**2005-09-17**|**An Introduction to Quantum Error Correction**|Daniel Gottesman et.al.|[quant-ph/0004072](http://arxiv.org/abs/quant-ph/0004072)|null|
+|**2026-12-31**|**SOFT v3: Fast and Exact Simulation of Fault-Tolerant Quantum Circuits under Coherent Noise**|Riling Li et.al.|[2612.51020](http://arxiv.org/abs/2612.51020)|null|
 |**2026-12-31**|**Quantum codes from noncommuting product checks**|Tron Omland et.al.|[2612.50904](http://arxiv.org/abs/2612.50904)|null|
 |**2026-12-31**|**AtomLossFEED: decoding delayed erasures with an effective energy**|Mingxin He et.al.|[2612.50799](http://arxiv.org/abs/2612.50799)|null|
 |**2026-12-31**|**Syndrome-based estimation of low logical error rates by error-stratified sampling with dynamic programming**|Kun Tang et.al.|[2612.50595](http://arxiv.org/abs/2612.50595)|null|
